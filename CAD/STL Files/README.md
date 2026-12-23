@@ -225,7 +225,7 @@ Besides the parts from the [hardware list](../../README.md#hardware) you need a 
 1. Put the two halves together. The motor connectors find each other.
 2. Fix them with ten **M3 × 25** from the back.
 3. Slide a brass rod into each groove of the outer ring. The opening of a groove is narrower than the rod, so they go in from the end and can't fall out of the side.
-4. Lay the glass on the face and slide the ring over both housings from the front.
+4. Glue the glass onto the face with a little B7000, let it dry, and slide the ring over both housings from the front.
 
 | Cut through a housing screw |
 | :---: |

@@ -205,10 +205,11 @@ Sizes, settings and weights are in [Printing and assembly](CAD/STL%20Files/READM
 | Brass rod 2.5 × 300 mm | **18** | Outer ring, [cut into 120 pieces of 36 mm](CAD/STL%20Files/README.md#120-brass-rods-for-the-ring) |
 | Copper rod 3 × 90 mm | **1** | The needle |
 | Rod 6 mm | **1** | [Shaft of the needle](CAD/STL%20Files/README.md#the-needle-and-its-shaft) |
-| Glass dome 150 mm, 15.8 mm high | **1** | In front of the face |
+| Glass dome 150 mm, 15.8 mm high | **1** | Glued onto the face |
 | Neodymium magnet 15 × 5 mm | **9** | Hold the meter on the AQI Board |
 | Diametric magnet 4 × 2 mm | **2** | Encoders |
-| B7000 glue, very thin double-sided tape | | Magnets, main board |
+| B7000 glue | | Magnets and glass |
+| Very thin double-sided tape | | Main board |
 
 ### Electronics
 
