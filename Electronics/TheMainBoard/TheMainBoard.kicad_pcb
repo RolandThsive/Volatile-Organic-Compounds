@@ -129,7 +129,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/GerberFile/")
+			(outputdirectory "../Gerbers/")
 		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
@@ -2625,7 +2625,7 @@
 			(uuid "5ff392d8-8f8b-4bd0-9ad8-2cb0723677fa")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/AP2114H_3v3/AP2114H_3v3.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/AP2114H_3v3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4272,7 +4272,7 @@
 			(uuid "af00f484-ba69-4c30-b430-de220705d437")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/DRV8833PWP/DRV8833PWP.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/DRV8833PWP.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5348,7 +5348,7 @@
 			(uuid "eca7a7b6-03f5-4de1-a354-ae04b293edf1")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/AS5600/AS5600.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/AS5600.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6297,7 +6297,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/Thermometer/Electronics/Libraries/PCA9546APWR/PCA9546APWR.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/PCA9546APWR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9558,7 +9558,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/XIAO_Series_ESP32C3/XIAO_ESP32C3.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/XIAO_ESP32C3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10096,7 +10096,7 @@
 			(uuid "a6308b34-8b43-459a-b713-4690397dfbfc")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/AS5600/AS5600.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/AS5600.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12968,7 +12968,7 @@
 			(uuid "0b06ad37-cfa4-4224-b0b6-9d6a3ae29277")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/spg40/Sensirion_Gas_Sensors_Software_GAS_CD_SGP40_STEP_File.step"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/SGP40.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13419,7 +13419,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/Libraries/SHT40-AD1B-R3/SHT40-BD1B-R3.STEP"
+		(model "${KIPRJMOD}/../Libraries/3D_Models/SHT40-BD1B-R3.step"
 			(offset
 				(xyz 0 0 0)
 			)

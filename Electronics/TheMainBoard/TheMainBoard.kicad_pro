@@ -537,7 +537,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/VOC/Electronics/GerberFile/",
+      "plot": "../Gerbers/",
       "specctra_dsn": "",
       "vrml": ""
     },

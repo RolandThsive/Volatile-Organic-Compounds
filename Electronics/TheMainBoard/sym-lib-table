@@ -1,5 +1,11 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "WireToPCB_5pins") (type "KiCad") (uri "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/Thermometer/Electronics/Libraries/WireToPCB_5pins.kicad_sym") (options "") (descr ""))
-	(lib (name "WireToPCB_Symbols") (type "KiCad") (uri "C:/Users/Rohit Tantiya/Desktop/Projects/AQI Board/Thermometer/Electronics/Libraries/WireToPCB/WireToPCB_Symbols.kicad_sym") (options "") (descr ""))
+	(lib (name "AP2114H_3v3") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/AP2114H_3v3.kicad_sym") (options "") (descr "3.3 V regulator"))
+	(lib (name "AS5600") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/AS5600.kicad_sym") (options "") (descr "Magnetic encoder"))
+	(lib (name "DMP3007LK3-13") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/DMP3007LK3-13.kicad_sym") (options "") (descr "Reverse polarity MOSFET"))
+	(lib (name "DRV8833PWP") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/DRV8833PWP.kicad_sym") (options "") (descr "Motor driver"))
+	(lib (name "PCA9546APWR") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/PCA9546APWR.kicad_sym") (options "") (descr "I2C switch"))
+	(lib (name "Seeed_Studio_XIAO_Series") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/Seeed_Studio_XIAO_Series.kicad_sym") (options "") (descr "XIAO boards by Seeed Studio"))
+	(lib (name "SPG40") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/SPG40.kicad_sym") (options "") (descr "Sensirion SGP4x gas sensor"))
+	(lib (name "WireToPCB_Symbols") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/WireToPCB_Symbols.kicad_sym") (options "") (descr "Wire and pogo pin pads"))
 )
