@@ -8,6 +8,8 @@
 #include "saved_settings.h"
 #include "setup_assistant.h"
 #include <math.h>
+#include <esp_system.h>
+#include <soc/rtc_cntl_reg.h>
 
 // Reads "<number> <number>", for example "120 3"
 static bool readTwoNumbers(const char *text, float &first, float &second) {
@@ -43,11 +45,14 @@ void hubUpdate() {
     // The same rule as in the Thermometer: only listen if a hub is connected
     bool hubConnected = (digitalRead(MODE_PIN) == HIGH);
 
+    if (!hubConnected) {                // then the text commands use the connector
+        readingNumbers = false;
+        return;
+    }
+
     char c;
     while ((c = receiveUSART()) != '\0') {
         lastByte = millis();
-        if (!hubConnected) continue;
-
         if (readingNumbers) {
             if (c == '\n' || c == '\r') {
                 numbers[length] = '\0';
@@ -78,31 +83,32 @@ void hubUpdate() {
     if (readingNumbers && millis() - lastByte > 500) readingNumbers = false;
 }
 
-// ---------- The computer ----------
+// ---------- Text commands ----------
 
 void printHelp() {
-    Serial.println("\n=== The VOC Meter ===");
-    Serial.println("c         set up the meter (once, after building it). c 1 = only the triangle, c 2 = only the needle");
-    Serial.println("v         show the latest VOC index and NOx index");
-    Serial.println("g         move the ticks to the latest values");
-    Serial.println("p 120 3   move the ticks to VOC 120 and NOx 3, for one minute");
-    Serial.println("r         one round: both ticks go to 500 and back to 0. Good for listening");
-    Serial.println("s 8 24    try other speeds: triangle and needle in degrees per second, slower is quieter");
-    Serial.println("s         back to the speeds in settings.h");
-    Serial.println("x         swap what the two ticks show");
-    Serial.println("d         details about the sensors, the encoders and the motors");
-    Serial.println("f         forget everything, like a new meter");
-    Serial.println("?         this list");
-    if (!saved.ready) Serial.println("\nThis meter is not set up yet. Type c and press Enter.");
+    console.println("\n=== The VOC Meter ===");
+    console.println("c         set up the meter (once, after building it). c 1 = only the triangle, c 2 = only the needle");
+    console.println("v         show the latest VOC index and NOx index");
+    console.println("g         move the ticks to the latest values");
+    console.println("p 120 3   move the ticks to VOC 120 and NOx 3, for one minute");
+    console.println("r         one round: both ticks go to 500 and back to 0. Good for listening");
+    console.println("s 8 24    try other speeds: triangle and needle in degrees per second, slower is quieter");
+    console.println("s         back to the speeds in settings.h");
+    console.println("x         swap what the two ticks show");
+    console.println("d         details about the sensors, the encoders and the motors");
+    console.println("f         forget everything, like a new meter");
+    console.println("u         update: wait for a new program, over USB or the 5-pin connector");
+    console.println("?         this list");
+    if (!saved.ready) console.println("\nThis meter is not set up yet. Type c and press Enter.");
 }
 
 static void printValues() {
     if (!air.sgp41Works) {
-        Serial.println("The gas sensor does not answer.");
+        console.println("The gas sensor does not answer.");
     } else if (!airQualityReady()) {
-        Serial.println("The gas sensor is still warming up, this takes about a minute.");
+        console.println("The gas sensor is still warming up, this takes about a minute.");
     } else {
-        Serial.printf("VOC index %d, NOx index %d\n", air.voc, air.nox);
+        console.printf("VOC index %d, NOx index %d\n", air.voc, air.nox);
     }
 }
 
@@ -118,45 +124,55 @@ static const char *problemText(TickProblem problem) {
 
 static void printDetails() {
     bool triangleShowsVoc = (TRIANGLE_SHOWS_VOC != saved.swapped);
-    Serial.println("\n--- Sensors ---");
-    if (air.sht40Works) Serial.printf("SHT4x: %.1f C, %.0f %% humidity\n", air.tempC, air.humidity);
-    else                Serial.println("SHT4x: does not answer");
-    if (air.sgp41Works) Serial.printf("SGP41: raw VOC %u, raw NOx %u\n", air.rawVoc, air.rawNox);
-    else                Serial.println("SGP41: does not answer");
+    console.println("\n--- Sensors ---");
+    if (air.sht40Works) console.printf("SHT4x: %.1f C, %.0f %% humidity\n", air.tempC, air.humidity);
+    else                console.println("SHT4x: does not answer");
+    if (air.sgp41Works) console.printf("SGP41: raw VOC %u, raw NOx %u\n", air.rawVoc, air.rawNox);
+    else                console.println("SGP41: does not answer");
     printValues();
 
-    Serial.println("--- Ticks ---");
+    console.println("--- Ticks ---");
     for (uint8_t t = 0; t < 2; t++) {
         uint8_t channel = (t == TRIANGLE) ? TRIANGLE_PCA_CHANNEL : NEEDLE_PCA_CHANNEL;
         uint8_t status, gain;
-        Serial.printf("The %s shows %s, %.0f degrees per second\n", tickName(t),
+        console.printf("The %s shows %s, %.0f degrees per second\n", tickName(t),
                       (t == TRIANGLE) == triangleShowsVoc ? "VOC" : "NOx", tickSpeed(t));
         if (!readAS5600Magnet(channel, status, gain)) {
-            Serial.println("  encoder: does not answer");
+            console.println("  encoder: does not answer");
             continue;
         }
         const char *magnet = !(status & 0x20) ? "NO MAGNET FOUND"
                            : (status & 0x10)  ? "magnet too weak, it should be closer"
                            : (status & 0x08)  ? "magnet too strong, it should be further away"
                                               : "magnet good";
-        Serial.printf("  encoder: %u of 4095, %s (gain %u, best is about 64)\n", readAS5600RawAngle(channel), magnet, gain);
+        console.printf("  encoder: %u of 4095, %s (gain %u, best is about 64)\n", readAS5600RawAngle(channel), magnet, gain);
         if (saved.ready) {
-            Serial.printf("  points at %.1f, driven by %s, %s\n", tickPosition(t),
+            console.printf("  points at %.1f, driven by %s, %s\n", tickPosition(t),
                           saved.motorOutput[t] == 0 ? "D0/D1" : "D2/D3", problemText(tickProblem(t)));
         }
     }
-    Serial.printf("--- Hub %s, meter %s ---\n", digitalRead(MODE_PIN) ? "connected" : "not connected",
+    console.printf("--- Hub %s, meter %s ---\n", digitalRead(MODE_PIN) ? "connected" : "not connected",
                   saved.ready ? "set up" : "NOT SET UP, type c");
 }
 
+// The ESP32-C3 starts its built-in loader instead of this program. The loader listens on USB and
+// on D6 and D7, and those two go to the 5-pin connector. Without power for a moment, the
+// meter starts normally again.
+static void waitForNewProgram() {
+    console.println("Waiting for a new program. To go back to the old one, take the power away for a moment.");
+    delay(200);                         // until this text is out
+    REG_WRITE(RTC_CNTL_OPTION1_REG, RTC_CNTL_FORCE_DOWNLOAD_BOOT);
+    esp_restart();
+}
+
 static bool isSetUp() {
-    if (!saved.ready) Serial.println("Not set up yet. Type c and press Enter.");
+    if (!saved.ready) console.println("Not set up yet. Type c and press Enter.");
     return saved.ready;
 }
 
 void consoleUpdate() {
     char line[32];
-    if (!consoleReadLine(line, sizeof(line))) return;
+    if (!console.readLine(line, sizeof(line))) return;
 
     const char *text = line;
     while (*text == ' ') text++;
@@ -182,16 +198,16 @@ void consoleUpdate() {
             holdTicks(60);
             showOnDial(first, second);
         } else {
-            Serial.println("Two numbers from 0 to 500, please. For example: p 120 3");
+            console.println("Two numbers from 0 to 500, please. For example: p 120 3");
         }
         break;
     case 'r':
         if (!isSetUp()) break;
-        Serial.println("0 ... 500 ... 0");
+        console.println("0 ... 500 ... 0");
         showOnDial(0, 0);
         if (ticksWaitUntilThere()) showOnDial(500, 500);
         if (ticksWaitUntilThere()) showOnDial(0, 0);
-        Serial.println(ticksWaitUntilThere() ? "Done." : "Something is wrong, type d.");
+        console.println(ticksWaitUntilThere() ? "Done." : "Something is wrong, type d.");
         break;
     case 's':
         if (readTwoNumbers(rest, first, second) && first >= 1 && first <= 90 && second >= 1 && second <= 180) {
@@ -200,25 +216,31 @@ void consoleUpdate() {
         } else if (*rest == '\0') {
             saved.speed[TRIANGLE] = saved.speed[NEEDLE] = 0.0f;
         } else {
-            Serial.println("Two numbers, please. For example: s 8 24");
+            console.println("Two numbers, please. For example: s 8 24");
             break;
         }
         saveSettings();
-        Serial.printf("Triangle %.0f, needle %.0f degrees per second. Type r to listen.\n", tickSpeed(TRIANGLE), tickSpeed(NEEDLE));
+        console.printf("Triangle %.0f, needle %.0f degrees per second. Type r to listen.\n", tickSpeed(TRIANGLE), tickSpeed(NEEDLE));
         break;
     case 'x':
         saved.swapped = !saved.swapped;
         saveSettings();
-        Serial.println((TRIANGLE_SHOWS_VOC != saved.swapped) ? "Triangle = VOC, needle = NOx" : "Triangle = NOx, needle = VOC");
+        console.println((TRIANGLE_SHOWS_VOC != saved.swapped) ? "Triangle = VOC, needle = NOx" : "Triangle = NOx, needle = VOC");
         if (saved.ready) showLatest();
         break;
     case 'd':
         printDetails();
         break;
     case 'f':
+        if (*rest != '\0') { printHelp(); break; }
         ticksWaitUntilThere();
         forgetSettings();
-        Serial.println("Forgotten. Type c to set up the meter.");
+        console.println("Forgotten. Type c to set up the meter.");
+        break;
+    case 'u':
+        if (*rest != '\0') { printHelp(); break; }
+        ticksWaitUntilThere();
+        waitForNewProgram();
         break;
     default:
         printHelp();

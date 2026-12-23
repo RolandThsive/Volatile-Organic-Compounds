@@ -1,7 +1,7 @@
 /*
   commands.h
   ------------------------------------------------
-  Commands from the hub (Serial1) and from the computer (USB).
+  Commands from the hub (5-pin connector, D10 is HIGH) and text commands (see console.h).
 
   From the hub, one letter each, and no letter is used by the Hygrometer (h, w)
   or the Thermometer (t, w, m):

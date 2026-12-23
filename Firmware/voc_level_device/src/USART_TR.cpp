@@ -2,6 +2,7 @@
 #include "main.h"
 
 void initializeUSART(unsigned long baudRate) {
+    Serial1.setTxBufferSize(2048);      // so a long text never makes the program wait
     Serial1.begin(baudRate, SERIAL_8N1, HUB_RX_PIN, HUB_TX_PIN);
 }
 

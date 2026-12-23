@@ -5,17 +5,27 @@ The program measures VOCs and NOx once per second and moves the two ticks to the
 [Back to the main README](../README.md) · [Electronics](../Electronics/README.md) · [Printing and assembly](../CAD/STL%20Files/README.md)
 
 > [!NOTE]
-> This program is compiled for the ESP32-C3 and tested on a simulated meter: every way to plug in the motors, different motors, loose gears, jammed ticks, dead sensors and bad wires. It has **not run on the real meter yet**, because the board still has to be soldered.
+> This program is compiled for the ESP32-C3 and tested on a simulated meter: every way to plug in the motors, different motors, loose gears, jammed ticks, dead sensors, bad wires and a hub. It has **not run on the real meter yet**, because the board still has to be soldered.
 
 ---
 
 ## First start
 
+**1. Flash the board before it goes into the housing.** Once it sits in there, no plug fits into the USB-C socket any more.
+
 1. Install [Visual Studio Code](https://code.visualstudio.com/) with the [PlatformIO](https://platformio.org/install/ide?install=vscode) extension.
-2. Open the folder [`voc_level_device`](voc_level_device) in it.
-3. Connect the XIAO by USB-C and press **Upload** (the arrow at the bottom), or type `pio run -t upload`.
-4. Open the **Serial Monitor** (the plug at the bottom), or type `pio device monitor`.
-5. Type `c` and press Enter. The meter nudges both motors softly and then asks you where its ticks point:
+2. Connect the XIAO by USB-C.
+3. Freshly soldered? Flash [`PCA9546_Devices_Tester`](Testing%20Programs/PCA9546_Devices_Tester) first. It shows if every chip answers.
+4. Open the folder [`voc_level_device`](voc_level_device) and press **Upload** (the arrow at the bottom), or type `pio run -t upload`.
+
+**2. Set up the finished meter through its 5-pin connector.** There are two ways to connect it to a computer:
+
+| With | How |
+| :--- | :--- |
+| A USB-serial adapter with **3.3 V** signals | 5V to `V++`, GND to `GND`, TX to `RX`, RX to `TX`. `GPIO` stays free |
+| A second ESP32 | Flash [`USART Master Communication`](Testing%20Programs/USART%20Master%20Communication) on it. The wiring is at the top of its code |
+
+Open the serial monitor at 115200 baud, type `c` and press Enter. The meter nudges both motors softly and then asks you where its ticks point:
 
 ```
 First both motors are nudged softly, to see which one turns which tick.
@@ -30,7 +40,7 @@ If not, type the number it points at (or - if it stands in the empty zone).
 > 
 ```
 
-6. Answer the same two questions for the needle. Done, and it stays done: the meter remembers everything without power, and also after a new upload.
+Answer the same two questions for the needle. Done, and it stays done: the meter remembers everything without power, and also after a new upload.
 
 > [!TIP]
 > Plug the motors in whichever way you like. If you take the meter apart later and plug a motor in the other way round, the meter notices it within one degree of movement, looks at the wiring again and carries on.
@@ -52,9 +62,9 @@ Type `r` to let both ticks go one round, and listen. Still too loud? Type `s 5 1
 
 ---
 
-## Commands on the computer
+## Text commands
 
-Type them in the serial monitor and press Enter.
+Type them in the serial monitor and press Enter. They work over USB, and over the 5-pin connector as long as `GPIO` is not HIGH.
 
 | Command | What it does |
 | :--- | :--- |
@@ -67,6 +77,7 @@ Type them in the serial monitor and press Enter.
 | `x` | Swaps what the two ticks show |
 | `d` | Details: sensors, encoders, magnets, motors |
 | `f` | Forgets everything, like a new meter |
+| `u` | Waits for a new program, see [Updating a finished meter](#updating-a-finished-meter) |
 | `?` | Shows this list |
 
 ---
@@ -102,6 +113,16 @@ No letter is used twice in the AQI Board, so one hub can talk to all of its mete
 | **VOC Meter** | `v` `g` `p` `q` |
 
 A small hub to copy from is in [`Testing Programs/USART Master Communication`](Testing%20Programs/USART%20Master%20Communication). Its `ask()` function works for all three meters.
+
+---
+
+## Updating a finished meter
+
+You don't have to open it. All you need is the USB-serial adapter on the 5-pin connector:
+
+1. Type `u` and press Enter. The meter now waits for a new program.
+2. Close the serial monitor and upload with the port of the adapter, for example `pio run -t upload --upload-port COM5`.
+3. Take the power away for a moment. The meter starts with the new program and still knows its set-up.
 
 ---
 
@@ -148,7 +169,8 @@ Everything you may want to change is in [`include/settings.h`](voc_level_device/
 | `ticks.cpp` | The silent glides, and which motor turns which tick |
 | `motor.cpp` | PWM and motor driver |
 | `setup_assistant.cpp` | The questions of the command `c` |
-| `commands.cpp` | Commands from the computer and the hub |
+| `commands.cpp` | The text commands and the commands from a hub |
+| `console.cpp` | Text over USB and over the 5-pin connector |
 | `saved_settings.cpp` | What the meter remembers without power |
 | `AS5600.cpp` · `sht40sensor.cpp` · `sgp41sensor.cpp` | I²C switch and encoders, temperature and humidity sensor, gas sensor |
 | `lib/` | Sensirion's gas index algorithm (BSD 3-Clause), so nothing has to be downloaded |
@@ -158,7 +180,7 @@ Everything you may want to change is in [`include/settings.h`](voc_level_device/
 | Program | What it does |
 | :--- | :--- |
 | [`PCA9546_Devices_Tester`](Testing%20Programs/PCA9546_Devices_Tester) | The first thing to flash on a freshly soldered board. Shows what answers, what is missing, and if the magnets are at a good distance |
-| [`USART Master Communication`](Testing%20Programs/USART%20Master%20Communication) | Plays the hub, on a second ESP32 |
+| [`USART Master Communication`](Testing%20Programs/USART%20Master%20Communication) | For a second ESP32. Plays the hub, and passes your text commands on to a finished meter |
 
 ---
 

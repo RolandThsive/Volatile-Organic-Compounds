@@ -24,6 +24,7 @@ static uint32_t nextMeasurement = 0;
 static uint32_t stepStarted = 0;
 static bool     sht40Started = false;
 
+static bool     heaterIsOff = false;            // the warm-up has to start with a cold sensor
 static bool     conditioned = false;            // is the NOx surface warmed up?
 static bool     conditioningRuns = false;
 static uint32_t conditioningStarted = 0;
@@ -58,9 +59,15 @@ static void sht40Result(bool worked) {
 }
 
 void airQualityBegin() {
-    // After a restart of the ESP32 alone the sensor may still be heating
-    sgp41HeaterOff();
     nextMeasurement = millis() + 100;
+}
+
+// Three tries, because a lost message must not make the warm-up longer than 10 seconds
+static bool startGasSensor() {
+    for (uint8_t tries = 0; tries < 3; tries++) {
+        if (startSGP41(thisIsConditioning, air.tempC, air.humidity)) return true;
+    }
+    return false;
 }
 
 void airQualityUpdate() {
@@ -73,6 +80,10 @@ void airQualityUpdate() {
         if ((int32_t)(now - nextMeasurement) < 0) return;
         nextMeasurement += MEASURE_EVERY_MS;
         if ((int32_t)(now - nextMeasurement) >= 0) nextMeasurement = now + MEASURE_EVERY_MS;
+
+        // Before a warm-up: after a restart of the ESP32 alone, or after bad messages, the
+        // sensor may still be heating
+        if (!conditioned && !conditioningRuns) heaterIsOff = sgp41HeaterOff();
 
         sht40Started = startSHT40();
         if (!sht40Started) sht40Result(false);
@@ -98,7 +109,7 @@ void airQualityUpdate() {
         }
         thisIsConditioning = !conditioned;
 
-        if (!startSGP41(thisIsConditioning, air.tempC, air.humidity)) {
+        if ((thisIsConditioning && !conditioningRuns && !heaterIsOff) || !startGasSensor()) {
             sgp41Result(false);
             step = WAIT_FOR_THE_SECOND;
             break;

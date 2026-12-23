@@ -6,7 +6,7 @@
   With a hub (D10 is HIGH) the ticks move when the hub says so.
   Without one the meter works on its own.
 
-  New meter? Flash this, open the serial monitor, type c and press Enter.
+  New meter? Flash this, type c in the serial monitor and press Enter.
 */
 
 #include "main.h"
@@ -72,7 +72,7 @@ static void workOnItsOwn() {
 
 void setup() {
     motorInitialize();                      // first of all, so nothing twitches
-    consoleBegin();
+    console.begin();
     initializeUSART(115200);
     pinMode(MODE_PIN, INPUT_PULLDOWN);
 
@@ -92,7 +92,7 @@ void loop() {
     airQualityUpdate();     // measure the air once per second
     ticksUpdate();          // move the ticks a tiny bit
     hubUpdate();            // commands from the hub
-    consoleUpdate();        // commands from the computer
+    consoleUpdate();        // text commands, over USB or the 5-pin connector
     workOnItsOwn();
     delay(1);
 }

@@ -5,8 +5,8 @@
   sensible value.
 
   You will NOT find motor pins, motor directions, encoder directions or zero
-  positions here. The meter works those out by itself: flash it, open the
-  serial monitor, type c, press Enter and answer its questions.
+  positions here. The meter works those out by itself: type c in the serial
+  monitor, press Enter and answer its questions.
   Plug the motors in whichever way you like.
 */
 

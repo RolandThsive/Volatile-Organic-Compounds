@@ -1,13 +1,17 @@
 /*
   USART Master Communication for the VOC Meter
   ------------------------------------------------
-  Plays the hub: asks the meter for its values and tells it when to move.
-  Runs on a second ESP32 (here a Waveshare ESP32-S3-Zero), not on the meter.
+  Runs on a second ESP32 (here a Waveshare ESP32-S3-Zero), not on the meter, and does two things:
+
+  1. It plays the hub: asks the meter for its values and tells it when to move.
+  2. It is a window to the meter: whatever you type in the serial monitor goes to the meter, and
+     its answers come back. That is how a finished meter is set up: type c and press Enter.
+     Type # to play the hub again.
 
   Wiring, S3-Zero to the 5-pin connector of the meter:
     GPIO 5  ->  RX   (D7 of the meter)
     GPIO 4  <-  TX   (D6 of the meter)
-    GPIO 6  ->  GPIO (D10 of the meter, HIGH tells it that a hub is connected)
+    GPIO 6  ->  GPIO (D10 of the meter. HIGH = commands of a hub, LOW = text commands)
     5V      ->  V++
     GND     --  GND
 
@@ -74,6 +78,36 @@ const char *stateText(int state) {
     }
 }
 
+// Passes everything on in both directions, until # is typed
+void window() {
+    digitalWrite(MODE_PIN, LOW);            // the meter listens to text commands now
+    delay(20);
+    Serial.println("\n--- Window to the meter. # = play the hub again ---");
+
+    while (true) {
+        while (Serial1.available() > 0) Serial.write(Serial1.read());
+        if (Serial.available() > 0) {
+            char c = Serial.read();
+            if (c == '#') break;
+            Serial1.write(c);
+        }
+        delay(1);
+    }
+
+    digitalWrite(MODE_PIN, HIGH);           // back to the commands of a hub
+    delay(20);
+    Serial.println("\n--- Playing the hub ---");
+}
+
+// Waits, but opens the window as soon as something is typed
+void pause(uint32_t ms) {
+    uint32_t started = millis();
+    while (millis() - started < ms) {
+        if (Serial.available() > 0) window();
+        delay(1);
+    }
+}
+
 void setup() {
     pinMode(MODE_PIN, OUTPUT);
     digitalWrite(MODE_PIN, HIGH);
@@ -81,7 +115,7 @@ void setup() {
     Serial.begin(115200);
     Serial1.begin(BAUD_RATE, SERIAL_8N1, HUB_RX_PIN, HUB_TX_PIN);
     delay(2000);
-    Serial.println("\n--- Hub test for the VOC Meter ---");
+    Serial.println("\n--- Hub test for the VOC Meter. Type anything to talk to the meter yourself ---");
 }
 
 void loop() {
@@ -89,10 +123,11 @@ void loop() {
 
     if (!ask('q', &state, 1)) {
         Serial.println("The meter does not answer. Check RX, TX and the GPIO pin.");
-        delay(3000);
+        pause(3000);
         return;
     }
     Serial.printf("The meter says: %s\n", stateText((int)state));
+    if (state == 3) Serial.println("Type c and press Enter to set it up.");
 
     if (ask('v', index, 2)) {
         Serial.printf("VOC index %.0f, NOx index %.0f\n", index[0], index[1]);
@@ -102,5 +137,5 @@ void loop() {
     // Any other position works too:
     // tell("p 250 100\n");
 
-    delay(30000);                           // the air does not change that fast
+    pause(30000);                           // the air does not change that fast
 }
