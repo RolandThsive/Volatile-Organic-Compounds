@@ -10,7 +10,7 @@ One board does everything: it smells the air, turns the two motors, reads where 
 
 <img src="Pictures/Board_Front.png" alt="Front of the main board with all important parts named" width="100%"/>
 
-<img src="Pictures/Board_Back.png" alt="Back of the main board with the two sensors named" width="85%"/>
+<img src="Pictures/Board_Back.png" alt="Back of the main board with the two sensors named" width="100%"/>
 
 Both sensors sit on the back, right behind the mesh of the back housing. The SHT4x has its own little island with slots around it, so the warmth of the other parts doesn't reach it.
 
