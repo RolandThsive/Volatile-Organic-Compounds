@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOC meter: 3D models</title>
+<!--
+  Preview of every model in ../3D_models, using its poster and its settings file.
+  Needs a web server: run  python -m http.server  in the "GLTF Files" folder,
+  then open  http://localhost:8000/Viewer/
+-->
+<style>
+  :root { --ink: #1d2023; --soft: #5f666d; --line: #dfe2e5; --accent: #1a66ad; }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; min-height: 640px; display: flex; flex-direction: column; background: #fff; color: var(--ink); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 20px 28px 0; }
+  h1 { margin: 0; font-size: 22px; font-weight: 650; }
+  #note { margin: 4px 0 0; color: var(--soft); min-height: 1.45em; }
+  #stage { position: relative; flex: 1; min-height: 0; }
+  model-viewer { width: 100%; height: 100%; --progress-bar-color: var(--accent); }
+  button { font: inherit; cursor: pointer; }
+  #controls { position: absolute; left: 28px; right: 28px; bottom: 14px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; pointer-events: none; }
+  #controls button { pointer-events: auto; padding: 8px 16px; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+  #controls button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  #groups { display: flex; gap: 4px; padding: 10px 24px 0; overflow-x: auto; border-top: 1px solid var(--line); }
+  #groups button { flex: 0 0 auto; padding: 6px 12px; font-size: 14px; color: var(--soft); background: none; border: 0; border-bottom: 2px solid transparent; }
+  #groups button[aria-selected="true"] { color: var(--ink); border-color: var(--accent); }
+  #models { display: flex; gap: 10px; padding: 12px 28px 20px; overflow-x: auto; }
+  #models button { flex: 0 0 132px; padding: 8px 6px; font-size: 13.5px; line-height: 1.25; color: var(--soft); background: none; border: 1px solid transparent; border-radius: 10px; }
+  #models img { display: block; width: 100%; height: 84px; margin-bottom: 6px; object-fit: contain; }
+  #models button:hover, #controls button:hover { border-color: #aeb4ba; }
+  #models button[aria-current="true"] { color: var(--ink); border-color: var(--accent); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 600px) { header { padding: 16px 16px 0; } #groups { padding: 8px 10px 0; } #models { padding: 10px 16px 14px; } #controls { left: 16px; right: 16px; } #note { min-height: 2.9em; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">VOC meter</h1>
+  <p id="note"></p>
+</header>
+<div id="stage">
+  <model-viewer id="viewer"></model-viewer>
+  <div id="controls"></div>
+</div>
+<div id="groups" role="tablist" aria-label="Groups"></div>
+<nav id="models" aria-label="Models"></nav>
+
+<script>
+  // group: [ file name , short label , title , what it shows , [clip or stage: label , animation , camera orbit , camera target ] ... ]
+  const GROUPS = {
+    "The meter": [
+      ["Assembly_VOC_Meter_Animated_compressed", "Whole meter", "The whole meter", "Everything assembled. Both ticks sweep from 0 to 500.", ["Tick 1", "Animation1"], ["Tick 2", "Animation2"], ["Both ticks", "Animation1 + Animation2"]],
+      ["VOC_Mechanisms_1_and_2_sweep_compressed", "Whole mechanism", "The whole mechanism", "Both ticks and everything that moves them, without the housing."],
+      ["VOC_Mechanism_1_motor1_cycloid_sweep_compressed", "Tick 1, cycloid", "Mechanism 1: tick 1 and the cycloid", "Motor 1 turns the 105-tooth gear. Tick 1 rides on it, and it drags the cycloid around the twelve rollers."],
+      ["VOC_Mechanism_2_motor2_needle_sweep_compressed", "Tick 2, needle", "Mechanism 2: tick 2, the needle", "Motor 2 turns the needle shaft through a 44-tooth idler."]
+    ],
+    "Housing": [
+      ["Assembled_Top_Housing_SubAssembly_compressed", "Top, assembled", "Top housing, assembled", "The face, with the 61814, the twelve rollers, both motors and all the hardware in place."],
+      ["Top_Housing_Part_compressed", "Top, printed part", "Top housing, printed part", "The bare print."],
+      ["Assembled_Bottom_Housing_SubAssembly_compressed", "Bottom, assembled", "Bottom housing, assembled", "The main board, the nine magnets and the pogo connectors in place."],
+      ["Bottom_Housing_Part_compressed", "Bottom, printed part", "Bottom housing, printed part", "The bare print, with the black mesh and the signature."],
+      ["Assembled_Outer_Ring_SubAssembly_compressed", "Ring, assembled", "Outer ring, assembled", "All 120 brass rods in their grooves."],
+      ["Outer_Ring_Part_compressed", "Ring, printed part", "Outer ring, printed part", "The bare print."]
+    ],
+    "Back bearing holder": [
+      ["Assembled_BackBearingHolder_With_Gears_compressed", "With gears", "Back bearing holder with gears", "The plate, its five bearings and every gear that sits in them."],
+      ["Assembled_BackBearingHolder_SubAssembly_compressed", "With bearings", "Back bearing holder with bearings", "The plate with its five bearings, standoffs and screws."],
+      ["BackBearingHolder_Part_compressed", "Printed part", "Back bearing holder, printed part", "The bare print."]
+    ],
+    "Bearings": [
+      ["VIM_Bearing_SKF_61814", "SKF 61814"], ["VIM_Bearing_SKF_6005", "SKF 6005"], ["VIM_Bearing_SKF_61806", "SKF 61806"], ["VIM_Bearing_SKF_61803", "SKF 61803"], ["VIM_Bearing_SKF_61801", "SKF 61801"], ["VIM_Bearing_SKF_626", "SKF 626"],
+      ["VIM_Bearing_SKF_625", "SKF 625"], ["VIM_Bearing_NMB_694", "NMB 694"], ["VIM_Bearing_NMB_MR106ZZ", "NMB MR106ZZ"], ["VIM_Bearing_NMB_MR84", "NMB MR84"], ["VIM_Bearing_NMB_MR74", "NMB MR74"]
+    ].map(([file, name]) => [file, name, name, "Either ring can turn. The balls and the cage follow at their real speed.", ["Outer ring turns", "OuterRing_30dps"], ["Inner ring turns", "InnerRing_30dps"]]),
+    "Electronics": [
+      ["TheMainBoard_VOC_Compressed", "Main board", "The main board", "With all of its parts."],
+      ["TheMainBoard_VOC_PCB_Compressed", "Bare PCB", "The main board, bare PCB", "Black, 0.8 mm thin, 112 x 94 mm."],
+      ["SeedStudio_ESP32C3", "XIAO ESP32C3", "Seeed Studio XIAO ESP32C3", "The dev board that sits on the main board."]
+    ],
+    "Printing": [
+      ["Top_Housing_Print_A1mini_compressed", "Top housing", "Printing the top housing", "White, black, white, then the marker at 4.2 and 5.6 mm, and ten standoffs and three nuts at 14.4 mm."],
+      ["Bottom_Housing_Print_A1mini_compressed", "Bottom housing", "Printing the bottom housing", "The marker at 3.6 mm, then four M2 nuts at 4.2 mm, each in its own printed shell."]
+    ],
+    "Shafts and rods": [
+      ["Shaft_Making_AllParts_compressed", "Making the 5 mm shafts", "Making the 5 mm shafts", "Twelve shafts, 17.2 mm long with a flat on one side, one for each roller.", ["1. Length", "Part1", "23.9deg 60deg 0.7m", "-0.02m 0.17m 0.06m"], ["2. Flat", "Part2", "23.9deg 50deg 0.45m", "-0.01m 0.17m 0.06m"], ["3. Press fit", "Part3", "23.9deg 65deg 0.9m", "-0.005m 0.23m 0.03m"]],
+      ["SubSubSubAssembly_625_BearingStack", "Finished roller", "A finished roller", "Shaft, SKF 625, 0.3 mm washer and the big head screw."],
+      ["2d5Shaft_Making_AllParts_compressed", "Making the 2.5 mm rods", "Making the 2.5 mm rods", "120 brass rods for the outer ring, 36 mm long.", ["1. Rough cut", "Part_1", "-122.8deg 55deg 0.6m", "0.2m -0.04m -0.08m"], ["2. In the jig", "Part_2", "-122.8deg 65deg 0.7m", "0.234m 0.1m -0.03m"], ["3. Drill as a lathe", "Part_3", "-122.8deg 65deg 0.7m", "0.234m 0.1m -0.03m"]],
+      ["2d5X36_Shaft", "Finished rod", "A finished rod", "Brass, 2.5 x 36 mm."]
+    ]
+  };
+  const $ = (id) => document.getElementById(id);
+  const viewer = $("viewer"), file = (folder, name, ext) => `../${folder}/${name}.${ext}`;
+  const button = (parent, text, click) => { const b = document.createElement("button"); b.type = "button"; b.textContent = text; b.addEventListener("click", click); parent.append(b); return b; };
+  let current = null, extra = [];
+
+  // settings files: "key = value" per line, none = not set, true = a plain flag
+  const readSettings = async (name) => {
+    const answer = await fetch(file("ModelParameters", name, "txt"));
+    if (!answer.ok) throw new Error(answer.status);
+    return (await answer.text()).split("\n").map((l) => l.split(/ = (.*)/)).filter((p) => p.length > 1).map(([k, v]) => [k.trim(), v.trim()]);
+  };
+
+  // one animation, or several at the same time: "A + B"
+  const playClip = async ([, clip, orbit, target], pressed) => {
+    [...$("controls").children].forEach((b) => b.id !== "play" && b.setAttribute("aria-pressed", b === pressed));
+    extra.forEach((n) => viewer.detachAnimation(n, { fade: false }));
+    const [first, ...others] = clip.split(" + ");
+    viewer.currentTime = 0;                               // rewind before switching, or the fade between two clips gets stuck
+    viewer.animationName = first;
+    if (orbit) { viewer.cameraTarget = target; viewer.cameraOrbit = orbit; }
+    extra = others;
+    await viewer.updateComplete;
+    viewer.play();
+    others.forEach((n) => viewer.appendAnimation(n, { fade: false }));
+    $("play").textContent = "Pause";
+  };
+
+  const showControls = (clips, picked) => {
+    $("controls").replaceChildren();
+    if (!viewer.availableAnimations.length) return;
+    const buttons = clips.map((c) => button($("controls"), c[0], (e) => playClip(c, e.currentTarget)));
+    const play = button($("controls"), viewer.paused ? "Play" : "Pause", () => { if (viewer.paused) viewer.play(); else viewer.pause(); play.textContent = viewer.paused ? "Play" : "Pause"; });
+    play.id = "play";
+    if (clips.length) playClip(clips[picked], buttons[picked]);
+  };
+
+  // the buttons appear once the model on screen is the one that was picked
+  viewer.addEventListener("load", (e) => {
+    if (e.detail.url !== file("3D_models", current[0], "glb")) return;
+    const clips = current.slice(4);
+    showControls(clips, clips.some((c) => c[1].includes(" + ")) ? clips.length - 1 : 0);
+  });
+
+  const show = async (model) => {
+    const [name, , title, note] = model;
+    [...$("models").children].forEach((b) => b.setAttribute("aria-current", b.dataset.name === name));
+    if (current && name === current[0]) return;
+    const first = !current;
+    current = model;
+    extra = [];
+    $("title").textContent = title;
+    $("note").textContent = note;
+    $("controls").replaceChildren();
+    try {
+      const settings = await readSettings(name);
+      if (current !== model) return;                      // another model was picked meanwhile
+      await customElements.whenDefined("model-viewer");
+      settings.forEach(([k, v]) => (v === "none" || v === "false") ? viewer.removeAttribute(k) : viewer.setAttribute(k, v === "true" ? "" : v));
+      viewer.poster = file("Posters", name, "webp");
+      if (!first) viewer.showPoster();                    // do not keep the old model on screen while the new one loads
+      viewer.src = file("3D_models", name, "glb");
+      await viewer.updateComplete;
+      viewer.dismissPoster();
+      history.replaceState(null, "", "#" + name);
+    } catch (e) {
+      $("note").textContent = location.protocol === "file:"
+        ? "This page needs a web server. Run  python -m http.server  in the GLTF Files folder, then open http://localhost:8000/Viewer/"
+        : "This model could not be loaded.";
+    }
+  };
+
+  const openGroup = (group, model) => {
+    [...$("groups").children].forEach((b) => b.setAttribute("aria-selected", b.textContent === group));
+    $("models").replaceChildren();
+    GROUPS[group].forEach((m) => {
+      const b = button($("models"), "", () => show(m));
+      b.dataset.name = m[0];
+      b.innerHTML = `<img src="${file("Posters", m[0], "webp")}" alt="">${m[1]}`;
+    });
+    show(model || GROUPS[group][0]);
+  };
+  Object.keys(GROUPS).forEach((g) => button($("groups"), g, () => openGroup(g)).setAttribute("role", "tab"));
+  const wanted = decodeURIComponent(location.hash.slice(1)), start = Object.keys(GROUPS).find((g) => GROUPS[g].some((m) => m[0] === wanted)) || "The meter";
+  openGroup(start, GROUPS[start].find((m) => m[0] === wanted));
+</script>
+<script type="module" src="https://unpkg.com/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+</body>
+</html>
