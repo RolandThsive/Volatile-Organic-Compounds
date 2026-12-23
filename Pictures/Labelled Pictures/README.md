@@ -10,10 +10,11 @@ What every part is called and what it does. The names are also the names of the 
 
 <img src="Exploded_Parts.png" alt="Exploded view of the VOC Meter in two towers. On the left the housing: glass, outer ring, top housing, motor holders, back bearing holder, pogo pin holders, main board and back housing. On the right the mechanism: needle, triangle, rollers, cycloid, eccentric, output disc, gears and the big bearings." width="100%"/>
 
-Three names that can be confusing:
+A few names that can be confusing:
 
 - **`Tick_2`** is the copper needle itself. **`Tick2_rod`** is the shaft that carries it.
 - **`BackHousing`** is the same part as `BottomHousing.3mf` and `SubAssembly_BottomHousing`.
+- **`Output_disc`** and **`Spur gear (105 teeth)`** are two STEP files, but they are printed as one part.
 - **`MG1`** gears belong to motor 1 and move the triangle, **`MG2`** gears belong to motor 2 and move the needle. Only the schematic of the board counts the motors the other way round.
 
 ---
