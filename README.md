@@ -119,6 +119,7 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 | Guide | What's in it |
 | :--- | :--- |
 | [**Printables and Turnables**](CAD/Printables%20and%20Turnables/README.md) | Everything you make for this meter, and how it goes together |
+| [**The 3D prints, file by file**](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/README.md) | All 13 print files: settings, every pause with a picture, supports, and what has to fit where |
 | [**Turnables**](CAD/Printables%20and%20Turnables/Turnables/README.md) | A drawing of every shaft and rod, and how to make them with pictures of every step |
 | [**Electronics**](Electronics/README.md) | The board, its parts list, how to order and solder it |
 | [**Firmware**](Firmware/README.md) | Flashing, the set-up in four questions, all commands |
@@ -157,7 +158,7 @@ The full write-up with interactive 3D models will be on the blog: [RO'H'BOTS](ht
 | MG2_Spur gear (44 teeth) | 1 | Idler | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) |
 | MG2_ALTSpur gear (25 teeth) | 1 | On the needle shaft, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) |
 
-Sizes, settings and weights are in [Printables and Turnables](CAD/Printables%20and%20Turnables/README.md#what-to-print). It's about 500 g of PETG.
+How to print each of them, with all pauses and pictures: [the 3D prints, file by file](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/README.md). It's about 500 g of PETG.
 
 ### Bearings
 

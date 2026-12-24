@@ -1,62 +1,65 @@
 # Printables and Turnables
 
-From the files in this folder to a finished VOC Meter: what to print, where to pause, how to make the shafts and rods, and how it all goes together.
+Everything you make for the VOC Meter, nothing left out: 24 printed pieces, three jigs and 150 pieces of metal. And how it all goes together.
 
 [Back to the main README](../../README.md) · [Parts and hardware list](../../README.md#bill-of-materials-bom) · [Labelled pictures](../../Pictures/Labelled%20Pictures/README.md) · [Cross-sections](../../Pictures/Cross%20Sections/README.md) · [Electronics](../../Electronics/README.md) · [Firmware](../../Firmware/README.md)
 
-**On this page:** [What to print](#what-to-print) · [Pauses](#pauses) · [Making the shafts and rods](#making-the-shafts-and-rods) · [Putting it together](#putting-it-together)
+**On this page:** [What to print](#what-to-print) · [What to turn](#what-to-turn) · [What you don't make](#what-you-dont-make) · [Putting it together](#putting-it-together)
+
+| The two long guides | |
+| :--- | :--- |
+| [**The 3MF files, one by one**](Bambu%203MF%20files/README.md) | Every plate, every setting, every pause with a picture, how the supports come off and what has to fit where |
+| [**Turnables**](Turnables/README.md) | A drawing of every shaft and rod, and pictures of every step on the lathe, in the vice and under the bench drill |
 
 ---
 
 ## What to print
 
-Everything was printed in PETG on a Bambu Lab A1 mini, with a 0.4 mm nozzle and 0.2 mm layers. PETG or nothing.
+Everything was printed in PETG on a Bambu Lab A1 mini, with a 0.4 mm nozzle and 0.2 mm layers. PETG or nothing. It's 500 g, plus 17 g for the supports of the top housing.
 
-- **Bambu Studio:** open the [3MF files](Bambu%203MF%20files). They already have the settings, supports and pauses.
-- **Any other slicer:** use the STLs. They already lie the right way on the bed, so don't turn them. The pause heights depend on it.
+- **Bambu Studio:** open the [3MF files](Bambu%203MF%20files/README.md). They already have the settings, supports and pauses.
+- **Any other slicer:** use the STLs. They already lie the right way on the bed, so don't turn them. The [pause heights](Bambu%203MF%20files/README.md#pauses) depend on it.
 
 ### Housing
 
-| Part | Qty | Size on the bed | Walls, infill | Supports | Weight | Files |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| TopHousing | 1 | 152 × 152 × 17 mm | 2, 100 % | In the model | 208 g | [STL](Housing%20Parts/TopHousing.stl) + [Black](Housing%20Parts/TopHousing_Black.stl) + [Supports](Housing%20Parts/TopHousing_Supports.stl) · [3MF](Bambu%203MF%20files/TopHousing.3mf) |
-| BackHousing | 1 | 152 × 152 × 17 mm | 3, 100 % | From the bed only | 121 g | [STL](Housing%20Parts/BackHousing.stl) + [Black](Housing%20Parts/BackHousing_Black.stl) · [3MF](Bambu%203MF%20files/BottomHousing.3mf) |
-| OuterRing | 1 | 158 × 158 × 36 mm | 2, 100 % | No | 43 g | [STL](Housing%20Parts/OuterRing.stl) · [3MF](Bambu%203MF%20files/OuterRing.3mf) |
-| BackBearing_Holder | 1 | 108 × 120 × 5.6 mm | 3, 100 % | No | 28 g | [STL](Housing%20Parts/BackBearing_Holder.stl) · [3MF](Bambu%203MF%20files/BackBearing_Holder.3mf) |
-| PogoPin_2P_Holder | 2 | 25 × 32 × 11 mm | 1, 100 % | Yes | 3.4 g each | [STL](Housing%20Parts/PogoPin_2P_Holder.stl) · [3MF](Bambu%203MF%20files/PogoPin_2P_Holder_2pieces.3mf) |
-| MotorUnit1Holder | 1 | 25 × 25 × 1.8 mm | 2, 100 % | No | 0.8 g | [STL](Housing%20Parts/MotorUnit1Holder.stl) · [3MF](Bambu%203MF%20files/MotorHolders.3mf) |
-| MotorUnit2Holder | 1 | 25 × 25 × 1.8 mm | 2, 100 % | No | 0.8 g | [STL](Housing%20Parts/MotorUnit2Holder.stl) · [3MF](Bambu%203MF%20files/MotorHolders.3mf) |
-| 3dPrintHelper_M2Nut | 4 | 6.6 × 5.7 × 3 mm | 2, 15 % | No | under 1 g | [STL](Housing%20Parts/3dPrintHelper_M2Nut.stl) · [3MF](Bambu%203MF%20files/3dPrintHelper_M2Nut.3mf) |
+| Part | Qty | What it is | PETG | How to print it | Files |
+| :--- | :---: | :--- | :---: | :--- | :---: |
+| TopHousing | 1 | The face, it carries the whole mechanism | 208 g | [TopHousing](Bambu%203MF%20files/README.md#11-top-housing) | [3MF](Bambu%203MF%20files/TopHousing.3mf) · [STL](Housing%20Parts/TopHousing.stl) + [STL](Housing%20Parts/TopHousing_Black.stl) + [STL](Housing%20Parts/TopHousing_Supports.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/TopHousing.step) |
+| BackHousing | 1 | Back, with the mesh and the signature | 121 g | [BottomHousing](Bambu%203MF%20files/README.md#10-back-housing) | [3MF](Bambu%203MF%20files/BottomHousing.3mf) · [STL](Housing%20Parts/BackHousing.stl) + [STL](Housing%20Parts/BackHousing_Black.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/BackHousing.step) |
+| OuterRing | 1 | Frame with 120 grooves | 43 g | [OuterRing](Bambu%203MF%20files/README.md#12-outer-ring) | [3MF](Bambu%203MF%20files/OuterRing.3mf) · [STL](Housing%20Parts/OuterRing.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/OuterRing.step) |
+| BackBearing_Holder | 1 | Back ends of all gears | 28 g | [BackBearing_Holder](Bambu%203MF%20files/README.md#9-back-bearing-holder) | [3MF](Bambu%203MF%20files/BackBearing_Holder.3mf) · [STL](Housing%20Parts/BackBearing_Holder.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/BackBearing_Holder.step) |
+| PogoPin_2P_Holder | 2 | Motor connectors | 3.4 g each | [PogoPin_2P_Holder_2pieces](Bambu%203MF%20files/README.md#8-connector-holders) | [3MF](Bambu%203MF%20files/PogoPin_2P_Holder_2pieces.3mf) · [STL](Housing%20Parts/PogoPin_2P_Holder.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/PogoPin_2P_Holder.step) |
+| MotorUnit1Holder | 1 | Lid of the triangle's motor | 0.8 g | [MotorHolders](Bambu%203MF%20files/README.md#7-motor-holders) | [3MF](Bambu%203MF%20files/MotorHolders.3mf) · [STL](Housing%20Parts/MotorUnit1Holder.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/MotorUnit1Holder.step) |
+| MotorUnit2Holder | 1 | Lid of the needle's motor | 0.8 g | [MotorHolders](Bambu%203MF%20files/README.md#7-motor-holders) | [3MF](Bambu%203MF%20files/MotorHolders.3mf) · [STL](Housing%20Parts/MotorUnit2Holder.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/MotorUnit2Holder.step) |
+| 3dPrintHelper_M2Nut | 4 | Shells around the buried M2 nuts | under 1 g | [3dPrintHelper_M2Nut](Bambu%203MF%20files/README.md#1-nut-shells) | [3MF](Bambu%203MF%20files/3dPrintHelper_M2Nut.3mf) · [STL](Housing%20Parts/3dPrintHelper_M2Nut.stl) · [STEP](../Step%20Files/Parts/Housing%20Parts/3dPrintHelper_M2Nut.step) |
 
 ### Mechanism
 
-| Part | Qty | Size on the bed | Walls, infill | Supports | Weight | Files |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| Output_disc, with the 105T gear | 1 | 86 × 86 × 13 mm | 2, 100 % | No | 39 g | [STL](Cycloidal%20Parts/Output_disc.stl) · [3MF](Bambu%203MF%20files/OutputDisc.3mf) |
-| Cycloid | 1 | 80 × 80 × 7 mm | 2, 100 % | No | 21 g | [STL](Cycloidal%20Parts/Cycloid.stl) · [3MF](Bambu%203MF%20files/Cycloid.3mf) |
-| ECC_Shaft | 1 | 30 × 30 × 20 mm | 2, 100 % | Yes | 9.8 g | [STL](Cycloidal%20Parts/ECC_Shaft.stl) · [3MF](Bambu%203MF%20files/ECC_Shaft.3mf) |
-| Tick_1, the triangle | 1 | 41 × 22 × 1 mm | 2, 15 % | No | under 1 g | [STL](Cycloidal%20Parts/Tick_1.stl) · [3MF](Bambu%203MF%20files/Tick_1.3mf) |
-| MG1_Spur gear (14 teeth) | 1 | 13 × 13 × 14 mm | 2, 100 % | No | 1.3 g | [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) |
-| MG1_Spur gear (16 teeth) | 1 | 14 × 14 × 14 mm | 2, 100 % | No | 1.6 g | [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) |
-| MG1_Spur gear (33 and 11 teeth) | 1 | 28 × 28 × 5.9 mm | 2, 100 % | No | 1.9 g | [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) |
-| MG1_Spur gear (35 teeth) | 1 | 37 × 37 × 15 mm | 2, 100 % | Yes | 3.9 g | [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) |
-| MG2_Spur gear (14 teeth) | 1 | 13 × 13 × 14 mm | 2, 100 % | No | 1.3 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
-| MG2_Spur gear (25 and 16 teeth) | 1 | 22 × 22 × 24 mm | 2, 100 % | Yes | 4.6 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
-| MG2_Spur gear (44 teeth) | 1 | 37 × 37 × 7.8 mm | 2, 100 % | No | 4.1 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
-| MG2_ALTSpur gear (25 teeth) | 1 | 22 × 22 × 8.1 mm | 2, 100 % | No | 1.5 g | [STL](Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
-| MG2_Spur gear (25 teeth) | instead | 22 × 22 × 8.6 mm | 2, 100 % | From the bed | 1.7 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) |
+| Part | Qty | What it is | PETG | How to print it | Files |
+| :--- | :---: | :--- | :---: | :--- | :---: |
+| Output_disc, with the 105 teeth gear | 1 | Carries the ten pins and the triangle | 39 g | [OutputDisc](Bambu%203MF%20files/README.md#4-output-disc) | [3MF](Bambu%203MF%20files/OutputDisc.3mf) · [STL](Cycloidal%20Parts/Output_disc.stl) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Output_disc.step) + [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.step) |
+| Cycloid | 1 | The wobbling disc | 21 g | [Cycloid](Bambu%203MF%20files/README.md#3-cycloid) | [3MF](Bambu%203MF%20files/Cycloid.3mf) · [STL](Cycloidal%20Parts/Cycloid.stl) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Cycloid.step) |
+| ECC_Shaft | 1 | The eccentric in the middle | 9.8 g | [ECC_Shaft](Bambu%203MF%20files/README.md#2-eccentric-shaft) | [3MF](Bambu%203MF%20files/ECC_Shaft.3mf) · [STL](Cycloidal%20Parts/ECC_Shaft.stl) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/ECC_Shaft.step) |
+| Tick_1 | 1 | The triangle | under 1 g | [Tick_1](Bambu%203MF%20files/README.md#13-triangle) | [3MF](Bambu%203MF%20files/Tick_1.3mf) · [STL](Cycloidal%20Parts/Tick_1.stl) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Tick_1.step) |
+| MG1_Spur gear (14 teeth) | 1 | On the triangle's motor | 1.3 g | [Motor1_GearStack](Bambu%203MF%20files/README.md#5-gears-of-motor-1) | [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) · [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.step) |
+| MG1_Spur gear (16 teeth) | 1 | The triangle's gear shaft, front half | 1.6 g | [Motor1_GearStack](Bambu%203MF%20files/README.md#5-gears-of-motor-1) | [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) · [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.step) |
+| MG1_Spur gear (33 and 11 teeth) | 1 | Its back half | 1.9 g | [Motor1_GearStack](Bambu%203MF%20files/README.md#5-gears-of-motor-1) | [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) · [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) + [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) |
+| MG1_Spur gear (35 teeth) | 1 | Encoder gear of the triangle | 3.9 g | [Motor1_GearStack](Bambu%203MF%20files/README.md#5-gears-of-motor-1) | [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) · [STL](Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step) |
+| MG2_Spur gear (14 teeth) | 1 | On the needle's motor | 1.3 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) |
+| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | 4.6 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) + [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) |
+| MG2_Spur gear (44 teeth) | 1 | Passes the motion on to the needle | 4.1 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) |
+| MG2_ALTSpur gear (25 teeth) | 1 | Needle gear with a set screw | 1.5 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) |
+| MG2_Spur gear (25 teeth) | or | Needle gear without one | 1.7 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.step) |
 
-**One of the two needle gears is enough.** The ALT version has a set screw and belongs on a needle shaft with a [25.7 mm long thin part](Turnables/README.md#the-shaft-of-the-needle). The plain one is only pushed on and fits the 22.8 mm of the STEP file.
-
-That's about 500 g of PETG, plus 17 g for the supports of the top housing.
+One of the two needle gears is enough. The ALT version belongs on a needle shaft with a [25.7 mm long thin part](Turnables/README.md#the-shaft-of-the-needle), the plain one fits the 22.8 mm of the STEP file.
 
 ### Jigs
 
-| Jig | Qty | Size on the bed | What it's for | Weight | File |
-| :--- | :---: | :---: | :--- | :---: | :---: |
-| Shaft_Shaper_5mm | 1 | 13 × 11 × 17 mm | Shortens the 5 mm shafts of the rollers and files their flat | 2.0 g | [STL](Jigs/Shaft_Shaper_5mm.stl) |
-| Rod_Finalizer_2d5mm_Part1 | 1 | 19 × 15 × 36 mm | Holds a brass rod while the drill turns it | 6.0 g | [STL](Jigs/Rod_Finalizer_2d5mm_Part1.stl) |
-| Rod_Finalizer_2d5mm_Part2 | 1 | 19 × 6.3 × 18 mm | Its other half | 2.3 g | [STL](Jigs/Rod_Finalizer_2d5mm_Part2.stl) |
+| Part | Qty | What it is | PETG | How to print it | Files |
+| :--- | :---: | :--- | :---: | :--- | :---: |
+| Shaft_Shaper_5mm | 1 | Length and flat of the roller shafts | 2.0 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](Jigs/Shaft_Shaper_5mm.stl) |
+| Rod_Finalizer_2d5mm_Part1 | 1 | Holds a brass rod while the drill turns it | 6.0 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](Jigs/Rod_Finalizer_2d5mm_Part1.stl) |
+| Rod_Finalizer_2d5mm_Part2 | 1 | Its other half | 2.3 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](Jigs/Rod_Finalizer_2d5mm_Part2.stl) |
 
 ### Colours
 
@@ -65,48 +68,39 @@ That's about 500 g of PETG, plus 17 g for the supports of the top housing.
 - **Cycloid and triangle:** black PETG, painted with a gold Posca marker for the brass look. A gold or brass filament is less work.
 - **Everything else:** white or black, as you like.
 
-> [!TIP]
-> The black parts and the supports have their own STL files. In a slicer other than Bambu Studio, open them **together** with the white one, as one object with several parts. Then everything is in the right place.
+### Pauses
+
+Seven of the thirteen prints stop on the way, so you can colour the supports with a marker or bury nuts and standoffs in the plastic. That's why all bearing seats come out perfectly flat. [All pauses with pictures](Bambu%203MF%20files/README.md#pauses), or [all of them cut open in one picture](Print_Pauses.png).
 
 ---
 
-## Pauses
+## What to turn
 
-The nuts and standoffs end up inside the plastic, and all bearing seats get perfectly flat. For that the print stops a few times.
+28 shafts, 120 brass rods, the needle and its shaft. A small lathe helps, but only the shaft of the needle really wants one.
 
-<img src="Print_Pauses.png" alt="Eleven cuts through the parts, one for each pause, showing what is already printed, what to do and what is printed after it. The heights are listed in the table below." width="100%"/>
+| Part | Qty | Size | What it is, and how to make it | Files |
+| :--- | :---: | :---: | :--- | :---: |
+| 4x5_Shaft | 2 | 4 × 5 mm | [Tips of the motor gears](Turnables/README.md#straight-shafts) | [Drawing](Turnables/Drawings/4x5_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/4x5_Shaft.step) |
+| 4x10_Shaft | 1 | 4 × 10 mm | [Back end of the needle's gear shaft](Turnables/README.md#straight-shafts) | [Drawing](Turnables/Drawings/4x10_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/4x10_Shaft.step) |
+| 4x15_Shaft | 2 | 4 × 15 mm | [Front ends of both gear shafts](Turnables/README.md#straight-shafts) | [Drawing](Turnables/Drawings/4x15_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/4x15_Shaft.step) |
+| 4x20_Shaft | 10 | 4 × 20 mm, M2 | [Output pins](Turnables/README.md#ten-output-pins) | [Drawing](Turnables/Drawings/4x20_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/4x20_Shaft.step) |
+| 5x10d9_Shaft | 1 | 5 × 10.9 mm | [Back end of the triangle's gear shaft](Turnables/README.md#straight-shafts) | [Drawing](Turnables/Drawings/5x10d9_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/5x10d9_Shaft.step) |
+| 5x20_shaft | 12 | 5 × 17.2 mm, M3, one flat | [Rollers](Turnables/README.md#twelve-shafts-for-the-rollers) | [Drawing](Turnables/Drawings/5x20_shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) |
+| m2d5x30 | 120 | 2.5 × 36 mm | [Brass rods of the outer ring](Turnables/README.md#120-brass-rods-for-the-ring) | [Drawing](Turnables/Drawings/m2d5x30.png) · [STEP](../Step%20Files/Parts/Housing%20Parts/m2d5x30.step) |
+| Tick2_rod | 1 | 11.4 and 6 mm, 32.7 mm long | [Shaft of the needle](Turnables/README.md#the-shaft-of-the-needle) | [Drawing](Turnables/Drawings/Tick2_rod.png) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Tick2_rod.step) |
+| Tick_2 | 1 | 3 × 90 mm | [The needle](Turnables/README.md#the-needle) | [Drawing](Turnables/Drawings/Tick_2.png) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Tick_2.step) |
 
-| Part | Pause at | What to do |
-| :--- | :---: | :--- |
-| TopHousing | after **0.8 mm** | Change the filament from white to black |
-| TopHousing | after **1.2 mm** | Change it back to white |
-| TopHousing | **4.2 mm** | Marker on the 2 supports for the NMB 694 |
-| TopHousing | **5.6 mm** | Marker on the 12 supports for the rollers |
-| TopHousing | **14.4 mm** | Drop in 10 M3 × 10 standoffs and 3 M3 nuts |
-| BackHousing | **3.6 mm** | Marker on the 10 supports for the screw heads |
-| BackHousing | **4.2 mm** | Drop in 4 M2 nuts, each one in its own `3dPrintHelper_M2Nut`, closed side up |
-| PogoPin_2P_Holder | **4.2 mm** | Marker on the 2 supports for the screw heads |
-| MotorUnit1Holder, MotorUnit2Holder | **1.2 mm** | Marker where the letters MU1 and MU2 will be |
-| ECC_Shaft | **6.2 mm** and **6.6 mm** | Marker on the supports, one step at each height |
-| MG1_Spur gear (35 teeth) | **6.2 mm** | Marker on the support under the teeth |
-| MG2_Spur gear (25 and 16 teeth) | **6.2 mm** | Marker on the support under the teeth |
-
-These heights are for 0.2 mm layers, and each one is the first layer printed **after** the pause. In Bambu Studio, slice the part, drag the layer slider to that height, right-click the **+** and choose **Add Pause**.
-
-- **Marker?** That's the [Sharpie Technique](https://www.youtube.com/shorts/kZ-3rjznSyk). Colour the top of the supports with a black permanent marker, and the next layer doesn't stick to them. So the supports can touch the part without any gap, and the surface above them comes out very flat. The bearings need exactly that.
-- **Print the four nut shells first.** You need them during the back housing's print.
-- **Lay everything out before you start**, so the print doesn't cool down while it waits.
-- **Nothing may stick out.** Anything above the last printed layer will hit the nozzle.
-
----
-
-## Making the shafts and rods
-
-28 shafts, 120 brass rods, the needle and its shaft. They have their own page, with a drawing of each one and a picture of every step, on a lathe or without one: **[Turnables](Turnables/README.md)**.
+All nine drawings in one file, ready to print: [All_Shaft_Drawings.pdf](Turnables/Drawings/All_Shaft_Drawings.pdf)
 
 | Every shaft in its own colour | Made on a lathe, or with a vice and a bench drill |
 | :---: | :---: |
 | <a href="Turnables/README.md#where-they-go"><img src="Turnables/Pictures/Where_They_Go_Front.png" width="420" alt="See-through mechanism with every shaft in its own colour"/></a> | <a href="Turnables/README.md#the-lathe"><img src="Turnables/Pictures/Needle_Shaft_2_Thin_Part.png" width="420" alt="The shaft of the needle in the chuck of a lathe"/></a> |
+
+---
+
+## What you don't make
+
+Bearings, screws, nuts, standoffs, washers, magnets, motors, connectors, the glass and the glue: they are all in the [hardware list](../../README.md#hardware). The board comes from a board factory, see [Electronics](../../Electronics/README.md).
 
 ---
 
@@ -198,9 +192,9 @@ Besides the parts from the [hardware list](../../README.md#hardware) you need a 
 3. Slide a brass rod into each groove of the outer ring. The opening of a groove is narrower than the rod, so they go in from the end and can't fall out of the side.
 4. Glue the glass onto the face with a little B7000, let it dry, and slide the ring over both housings from the front.
 
-| Cut through a housing screw |
-| :---: |
-| <a href="../../Pictures/Cross%20Sections/Housing_Screw.png"><img src="../../Pictures/Cross%20Sections/Housing_Screw.png" width="440" alt="Cut through one of the ten housing screws, the glass, the ring and a brass rod"/></a> |
+| The first brass rods | Cut through a housing screw |
+| :---: | :---: |
+| <a href="../../Pictures/Real%20Pictures/Shafts%20and%20Rods/Brass_Rods_in_the_Outer_Ring.jpg"><img src="../../Pictures/Thumbnails/Brass_Rods_in_the_Outer_Ring.jpg" width="290" alt="The white outer ring with the first brass rods in its grooves"/></a> | <a href="../../Pictures/Cross%20Sections/Housing_Screw.png"><img src="../../Pictures/Cross%20Sections/Housing_Screw.png" width="440" alt="Cut through one of the ten housing screws, the glass, the ring and a brass rod"/></a> |
 
 ### 8. Set it up
 

@@ -2,7 +2,7 @@
 
 Every piece of metal in the VOC Meter that you make yourself: 28 shafts, 120 brass rods, the needle and its shaft. With a drawing of each one, the STEP file, and pictures of every step.
 
-[Back to Printables and Turnables](../README.md) · [Main README](../../../README.md) · [Hardware list](../../../README.md#hardware) · [The 3D prints, file by file](../Bambu%203MF%20files)
+[Back to Printables and Turnables](../README.md) · [Main README](../../../README.md) · [Hardware list](../../../README.md#hardware) · [The 3D prints, file by file](../Bambu%203MF%20files/README.md)
 
 **On this page:** [The parts](#the-parts) · [Where they go](#where-they-go) · [The lathe](#the-lathe) · [The six cuts](#the-six-cuts) · [Straight shafts](#straight-shafts) · [Output pins](#ten-output-pins) · [Roller shafts](#twelve-shafts-for-the-rollers) · [Brass rods](#120-brass-rods-for-the-ring) · [Shaft of the needle](#the-shaft-of-the-needle) · [Needle](#the-needle) · [No lathe?](#no-lathe)
 
@@ -167,7 +167,7 @@ The jig is two printed halves, six M2 × 12 screws and six M2 nuts. It turns a b
 <table>
 <tr>
 <td width="50%" valign="top"><b>1. Cut</b><br><a href="Pictures/Brass_Rod_1_Cut.png"><img src="Pictures/Brass_Rod_1_Cut.png" width="100%" alt="Side cutters cut a long brass rod into pieces"/></a><br>Cut each 300 mm rod into 7 pieces. They are a few millimeters too long, and that's good.</td>
-<td width="50%" valign="top"><b>2. Into the jig</b><br><a href="Pictures/Brass_Rod_2_Into_the_Jig.png"><img src="Pictures/Brass_Rod_2_Into_the_Jig.png" width="100%" alt="A piece of brass rod between the two halves of the jig, a screw above it"/></a><br>Put a piece between the two halves and tighten the six screws.</td>
+<td width="50%" valign="top"><b>2. Into the jig</b><br><a href="Pictures/Brass_Rod_2_Into_the_Jig.png"><img src="Pictures/Brass_Rod_2_Into_the_Jig.png" width="100%" alt="A piece of brass rod between the two halves of the jig, a screw above it"/></a><br>Put a piece between the two halves and tighten the screws. Four of the six are enough, as you can see on the real ones.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><b>3. Into the drill</b><br><a href="Pictures/Brass_Rod_3_Into_the_Drill.png"><img src="Pictures/Brass_Rod_3_Into_the_Drill.png" width="100%" alt="The head of a bench drill, its chuck holds the round neck of the jig"/></a><br>The round neck goes straight into the chuck of the bench drill.</td>
