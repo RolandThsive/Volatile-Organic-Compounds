@@ -18,7 +18,7 @@ The small parts come first, for a reason: they show you if your printer hits the
 
 | | File | What's on the plate | PETG | Walls, infill | Supports | Pauses | Speed |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| [1](#1-nut-shells) | 3dPrintHelper_M2Nut | 9 nut shells, 4 are needed | 0.6 g | 2, 15 % | No | No | Slow |
+| [1](#1-nut-shells) | 3dPrintHelper_M2Nut | 9 nut shells, 4 are needed | 0.6 g | 2, 100 % | No | No | Slow |
 | [2](#2-eccentric-shaft) | ECC_Shaft | The eccentric in the middle | 10 g | 2, 100 % | Yes | 2 | Fast |
 | [3](#3-cycloid) | Cycloid | The wobbling disc | 21 g | 2, 100 % | No | No | Slow |
 | [4](#4-output-disc) | OutputDisc | Output disc with its 105 teeth | 39 g | 2, 100 % | No | No | Fast |
@@ -30,7 +30,7 @@ The small parts come first, for a reason: they show you if your printer hits the
 | [10](#10-back-housing) | BottomHousing | Back housing, mesh and signature | 121 g | 3, 100 % | Yes | 2 | Slow |
 | [11](#11-top-housing) | TopHousing | The big one with the scale | 208 g + 17 g | 2, 100 % | In the model | 3 | Fast |
 | [12](#12-outer-ring) | OuterRing | Ring with 120 grooves | 43 g | 2, 100 % | No | No | Fast |
-| [13](#13-triangle) | Tick_1 | The triangle | 0.3 g | 2, 15 % | No | No | Fast |
+| [13](#13-triangle) | Tick_1 | The triangle | 0.3 g | 1, 100 % | No | No | Fast |
 
 That's 500 g of PETG and 17 g of supports.
 
@@ -104,7 +104,10 @@ Only two files need the black filament: the top housing and the back housing.
 
 ### 100 % infill
 
-Eleven of the thirteen files are solid. The bearings are pressed in, the gears carry their load on a few millimeters of plastic, and the screws cut their own thread. Only the nut shells and the triangle have 15 %, and they are so thin that they come out solid anyway.
+Every part is printed solid. The bearings are pressed in, the gears carry their load on a few millimeters of plastic, and the screws cut their own thread.
+
+> [!NOTE]
+> Two files are still saved with other numbers. Change them before you slice: the [nut shells](#1-nut-shells) to 100 % infill, and the [triangle](#13-triangle) to 100 % infill and 1 wall.
 
 ---
 
@@ -157,7 +160,7 @@ Each height is the first layer that gets printed **after** the pause, just like 
 | :--- | :--- |
 | **On the plate** | 9 pieces, 6.6 × 5.7 × 3 mm each. The meter needs 4 |
 | **PETG** | 0.6 g, white or black |
-| **In the file** | 2 walls, 15 % grid, slow, 60 mm/s, no supports, no pauses |
+| **In the file** | 2 walls, slow, 60 mm/s, no supports, no pauses. The infill is still saved as 15 %, **set it to 100 %** |
 
 <a href="Pictures/3dPrintHelper_M2Nut_Plate.png"><img src="Pictures/3dPrintHelper_M2Nut_Plate.png" width="560" alt="Nine small hexagon shells on the print plate"/></a>
 
@@ -567,7 +570,7 @@ The long one, and the one where a mistake hurts the most. **Have ready:** the ma
 | :--- | :--- |
 | **On the plate** | 1 piece, 41 × 22 × 1 mm, front side down |
 | **PETG** | 0.3 g, black or gold |
-| **In the file** | 2 walls, 15 % infill, Bambu standard, up to 300 mm/s, no supports, no pauses |
+| **In the file** | Bambu standard, up to 300 mm/s, no supports, no pauses. Still saved with 2 walls and 15 % infill, **set 1 wall and 100 %** |
 
 <a href="Pictures/Tick_1_Plate.png"><img src="Pictures/Tick_1_Plate.png" width="560" alt="The triangle on the print plate"/></a>
 
