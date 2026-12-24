@@ -103,7 +103,6 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 
 | From the front | From the back |
 | :---: | :---: |
-| <img src="Pictures/Animations/Mechanism_Front.webp" width="380" alt="Rendered animation of the mechanism from the front. The triangle and the needle move, and the cycloid wobbles through the rollers"/> | <img src="Pictures/Animations/Mechanism_Back.webp" width="380" alt="Rendered animation of the mechanism from the back with all gears turning"/> |
 | <img src="Pictures/Animations/Mechanism_Front_CAD.webp" width="380" alt="CAD animation of the mechanism from the front. The triangle and the needle move, and the cycloid wobbles through the rollers"/> | <img src="Pictures/Animations/Mechanism_Back_CAD.webp" width="380" alt="CAD animation of the mechanism from the back with all gears turning"/> |
 
 </div>
