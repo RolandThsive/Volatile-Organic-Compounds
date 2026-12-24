@@ -154,7 +154,7 @@ The full write-up with interactive 3D models will be on the blog: [RO'H'BOTS](ht
 | MG1_Spur gear (33 and 11 teeth) | 1 | 33 turn the output disc, 11 turn the encoder gear | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) + [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) |
 | MG1_Spur gear (35 teeth) | 1 | Encoder gear of the triangle, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl) |
 | MG2_Spur gear (14 teeth) | 1 | Helical, on the needle's motor | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) |
-| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) + [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) |
+| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%2C%20gear%20shaft%29.step) + [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) |
 | MG2_Spur gear (44 teeth) | 1 | Idler | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) |
 | MG2_ALTSpur gear (25 teeth) | 1 | On the needle shaft, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) |
 
@@ -206,7 +206,7 @@ How to print each of them, with all pauses and pictures: [the 3D prints, file by
 | Shaft 5 × 10.9 mm | **1** | [Back end of the triangle's gear shaft](CAD/Printables%20and%20Turnables/Turnables/README.md#straight-shafts) |
 | Brass rod 2.5 × 300 mm | **18** | Outer ring, [cut into 120 pieces of 36 mm](CAD/Printables%20and%20Turnables/Turnables/README.md#120-brass-rods-for-the-ring) |
 | Copper rod 3 × 90 mm | **1** | [The needle](CAD/Printables%20and%20Turnables/Turnables/README.md#the-needle) |
-| Rod 12 mm, 60 mm long | **1** | [Shaft of the needle](CAD/Printables%20and%20Turnables/Turnables/README.md#the-shaft-of-the-needle), turned. Or a 6 mm rod and a printed hub |
+| Rod 12 mm, 60 mm long | **1** | [Shaft of the needle](CAD/Printables%20and%20Turnables/Turnables/README.md#the-shaft-of-the-needle), turned on a lathe |
 | Glass dome 150 mm, 15.8 mm high | **1** | Glued onto the face |
 | Neodymium magnet 15 × 5 mm | **9** | Hold the meter on the AQI Board |
 | Diametric magnet 4 × 2 mm | **2** | Encoders |

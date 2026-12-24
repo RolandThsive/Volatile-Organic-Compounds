@@ -322,7 +322,7 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 ## 6. Gears of motor 2
 
-| File | [Motor2_GearStack.3mf](Motor2_GearStack.3mf)<br>STL: [25 and 16 teeth](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [14](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [44](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [ALT 25](../STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl)<br>STEP: [25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) · [16](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [14](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [44](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [ALT 25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step)<br>Render: [25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.png) · [16](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.png) · [14](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.png) · [44](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.png) · [ALT 25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.png) |
+| File | [Motor2_GearStack.3mf](Motor2_GearStack.3mf)<br>STL: [25 and 16 teeth](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [14](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [44](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [ALT 25](../STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl)<br>STEP: [25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%2C%20gear%20shaft%29.step) · [16](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [14](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [44](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [ALT 25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step)<br>Render: [25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%2C%20gear%20shaft%29.png) · [16](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.png) · [14](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.png) · [44](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.png) · [ALT 25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.png) |
 | :--- | :--- |
 | **On the plate** | 4 gears, all for the needle |
 | **PETG** | 11 g, white or black |
@@ -349,7 +349,6 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 - **The set screw** of the ALT gear goes into a 2.6 mm hole at the side. Cut the thread with an M3 tap, or carefully with the screw itself. It's 4 mm long at most, so it disappears in the hub.
 - **Two versions of the needle gear.** The ALT one in this file needs a needle shaft with a [25.7 mm long thin part](../Turnables/README.md#the-shaft-of-the-needle). The [plain one](#parts-without-a-3mf-file) has no set screw and fits the 22.8 mm of the STEP file.
-- The STEP file of the 25 teeth gear in the tall stack is called `MG2_Spur gear (30 teeth)`. Count them, it has 25.
 
 **What has to fit**
 
@@ -592,7 +591,7 @@ Five layers, done in a few minutes. The countersinks for the screws are on the s
 
 ## Parts without a 3MF file
 
-The three jigs and two spare parts only exist as STL files. They already lie the right way on the bed.
+The three jigs and one spare part only exist as STL files. They already lie the right way on the bed.
 
 <a href="Pictures/Jigs_Plate.png"><img src="Pictures/Jigs_Plate.png" width="100%" alt="The three jigs on the print plate"/></a>
 
@@ -602,7 +601,6 @@ The three jigs and two spare parts only exist as STL files. They already lie the
 | [Rod_Finalizer_2d5mm_Part1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) | 1 to 3 | 19 × 15 × 35.8 mm | 6 g | 100 % infill, stands on its round neck, supports from the bed under the block |
 | [Rod_Finalizer_2d5mm_Part2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl) | 1 to 3 | 19 × 6.3 × 17.8 mm | 2.3 g | 100 % infill |
 | [MG2_Spur gear (25 teeth)](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) | instead of the ALT gear | 22 × 22 × 8.6 mm | 1.7 g | Like the other gears, supports from the bed under the teeth |
-| [Tick2_rod_Long](../STL%20Files/Cycloidal%20Parts/Tick2_rod_Long.stl) | instead of a turned shaft | 11.4 × 11.4 × 32.7 mm | 1.7 g | 100 % infill, slowly. Nobody has tested it yet |
 
 Layers, temperatures and flow are the same as [above](#settings). What the jigs are good for is on the [Turnables page](../Turnables/README.md).
 

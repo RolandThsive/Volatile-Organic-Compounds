@@ -18,7 +18,7 @@ Every piece of metal in the VOC Meter that you make yourself: 28 shafts, 120 bra
 | 4x20_Shaft | 10 | 4 × 20 mm, M2 | 4 mm rod | Output pins, they carry the MR74 bearings | [Drawing](Drawings/4x20_Shaft.png) · [STEP](../../Step%20Files/Hardware/Fasteners/Shafts/4x20_Shaft.step) |
 | 5x10d9_Shaft | 1 | 5 × 10.9 mm | 5 mm rod | Back end of the triangle's gear shaft | [Drawing](Drawings/5x10d9_Shaft.png) · [STEP](../../Step%20Files/Hardware/Fasteners/Shafts/5x10d9_Shaft.step) |
 | 5x20_shaft | 12 | 5 × 17.2 mm, M3, one flat | 5 × 20 mm shaft with M3 thread | Rollers | [Drawing](Drawings/5x20_shaft.png) · [STEP](../../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) |
-| m2d5x30 | 120 | 2.5 × 36 mm | 18 brass rods of 300 mm | One in each groove of the outer ring | [Drawing](Drawings/m2d5x30.png) · [STEP](../../Step%20Files/Parts/Housing%20Parts/m2d5x30.step) |
+| m2d5x36 | 120 | 2.5 × 36 mm | 18 brass rods of 300 mm | One in each groove of the outer ring | [Drawing](Drawings/m2d5x36.png) · [STEP](../../Step%20Files/Parts/Housing%20Parts/m2d5x36.step) |
 | Tick2_rod | 1 | 11.4 and 6 mm, 32.7 mm long | 12 mm rod | Shaft of the needle | [Drawing](Drawings/Tick2_rod.png) · [STEP](../../Step%20Files/Parts/Cycloidal%20Parts/Tick2_rod.step) |
 | Tick_2 | 1 | 3 × 90 mm | 3 mm copper rod | The needle | [Drawing](Drawings/Tick_2.png) · [STEP](../../Step%20Files/Parts/Cycloidal%20Parts/Tick_2.step) |
 
@@ -158,9 +158,9 @@ Then do that eleven more times. Without the flat, the shaft would end up 0.9 mm 
 
 ## 120 brass rods for the ring
 
-**m2d5x30**, 120 pieces · [m2d5x30.step](../../Step%20Files/Parts/Housing%20Parts/m2d5x30.step) · Jig: [Part 1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) and [Part 2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl)
+**m2d5x36**, 120 pieces · [m2d5x36.step](../../Step%20Files/Parts/Housing%20Parts/m2d5x36.step) · Jig: [Part 1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) and [Part 2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl)
 
-<a href="Drawings/m2d5x30.png"><img src="Drawings/m2d5x30.png" width="760" alt="Drawing of the brass rod, 2.5 mm thick and 36 mm long"/></a>
+<a href="Drawings/m2d5x36.png"><img src="Drawings/m2d5x36.png" width="760" alt="Drawing of the brass rod, 2.5 mm thick and 36 mm long"/></a>
 
 The jig is two printed halves, six M2 × 12 screws and six M2 nuts. It turns a bench drill into a lathe, and it's 35.8 mm long, so every rod comes out at 36 mm. No measuring needed.
 
@@ -194,7 +194,7 @@ The jig is two printed halves, six M2 × 12 screws and six M2 nuts. It turns a b
 
 <a href="Drawings/Tick2_rod.png"><img src="Drawings/Tick2_rod.png" width="760" alt="Drawing of the needle shaft: a head of 11.4 mm with a cross hole, and a thin part of 6 mm with a flat"/></a>
 
-The only part that really wants a lathe. Start with a **12 mm rod** of aluminium, brass or steel.
+The only part that can't be made without a lathe. Start with a **12 mm rod** of aluminium, brass or steel.
 
 **25.7 or 22.8 mm?** The thin part is 25.7 mm long for the gear that comes with the 3MF file, `MG2_ALTSpur gear (25 teeth)`. It grips the shaft 5 mm deep and has a set screw. In the STEP file it's 22.8 mm, that fits the plain [`MG2_Spur gear (25 teeth)`](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl), which is only pushed or glued on.
 
@@ -253,7 +253,7 @@ The one with 25.7 mm as a STEP file, if somebody else turns it for you: [Tick2_r
 
 ## No lathe?
 
-Almost everything works without one:
+Everything works without one, except for the shaft of the needle:
 
 | Part | Without a lathe |
 | :--- | :--- |
@@ -261,6 +261,6 @@ Almost everything works without one:
 | Rollers | The jig, a vice, a saw and files. That's the normal way |
 | Brass rods | The jig and a bench drill. That's the normal way too |
 | Needle | A drill and a file |
-| Shaft of the needle | A 6 mm rod with the same flat, and a printed hub with two holes: one for the rod with a set screw, one for the needle. Or print the whole shaft: [`Tick2_rod_Long.stl`](../STL%20Files/Cycloidal%20Parts/Tick2_rod_Long.stl), but nobody has tested it yet |
+| Shaft of the needle | **Not possible.** This one needs a lathe. Somebody who has one can turn it for you with the [drawing](Drawings/Tick2_rod.png) and the [STEP file](../../Miscellaneous%20Stuff/Tick2_rod_Long.step) |
 
 **Is a shaft straight?** Roll it over a glass plate and listen. A bent one rattles.

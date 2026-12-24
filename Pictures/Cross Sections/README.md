@@ -51,7 +51,7 @@ The small gear on the same shaft has 11 teeth and turns a gear with 35. That is 
 
 <img src="Needle_Drive.png" alt="Cut along the gears from motor 2 to the needle shaft" width="100%"/>
 
-14 to 16 teeth again, then 25, a 44 teeth idler, and 25 on the needle shaft. The magnet sits right on the end of that shaft. The part called `MG2_Spur gear (30 teeth)` has 25 teeth, despite its name.
+14 to 16 teeth again, then 25, a 44 teeth idler, and 25 on the needle shaft. The magnet sits right on the end of that shaft.
 
 ---
 

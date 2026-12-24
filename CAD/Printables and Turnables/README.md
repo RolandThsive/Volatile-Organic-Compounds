@@ -46,7 +46,7 @@ Everything was printed in PETG on a Bambu Lab A1 mini, with a 0.4 mm nozzle and 
 | MG1_Spur gear (33 and 11 teeth) | 1 | Its back half | 1.9 g | [Motor1_GearStack](Bambu%203MF%20files/README.md#5-gears-of-motor-1) | [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) · [STL](STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) + [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) |
 | MG1_Spur gear (35 teeth) | 1 | Encoder gear of the triangle | 3.9 g | [Motor1_GearStack](Bambu%203MF%20files/README.md#5-gears-of-motor-1) | [3MF](Bambu%203MF%20files/Motor1_GearStack.3mf) · [STL](STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step) |
 | MG2_Spur gear (14 teeth) | 1 | On the needle's motor | 1.3 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) |
-| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | 4.6 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) + [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) |
+| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | 4.6 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%2C%20gear%20shaft%29.step) + [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) |
 | MG2_Spur gear (44 teeth) | 1 | Passes the motion on to the needle | 4.1 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) |
 | MG2_ALTSpur gear (25 teeth) | 1 | Needle gear with a set screw | 1.5 g | [Motor2_GearStack](Bambu%203MF%20files/README.md#6-gears-of-motor-2) | [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) · [STL](STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) |
 | MG2_Spur gear (25 teeth) | or | Needle gear without one | 1.7 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) · [STEP](../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.step) |
@@ -76,7 +76,7 @@ Seven of the thirteen prints stop on the way, so you can colour the supports wit
 
 ## What to turn
 
-28 shafts, 120 brass rods, the needle and its shaft. A small lathe helps, but only the shaft of the needle really wants one.
+28 shafts, 120 brass rods, the needle and its shaft. A small lathe helps. The shaft of the needle is the only part that can't be made without one.
 
 | Part | Qty | Size | What it is, and how to make it | Files |
 | :--- | :---: | :---: | :--- | :---: |
@@ -86,7 +86,7 @@ Seven of the thirteen prints stop on the way, so you can colour the supports wit
 | 4x20_Shaft | 10 | 4 × 20 mm, M2 | [Output pins](Turnables/README.md#ten-output-pins) | [Drawing](Turnables/Drawings/4x20_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/4x20_Shaft.step) |
 | 5x10d9_Shaft | 1 | 5 × 10.9 mm | [Back end of the triangle's gear shaft](Turnables/README.md#straight-shafts) | [Drawing](Turnables/Drawings/5x10d9_Shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/5x10d9_Shaft.step) |
 | 5x20_shaft | 12 | 5 × 17.2 mm, M3, one flat | [Rollers](Turnables/README.md#twelve-shafts-for-the-rollers) | [Drawing](Turnables/Drawings/5x20_shaft.png) · [STEP](../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) |
-| m2d5x30 | 120 | 2.5 × 36 mm | [Brass rods of the outer ring](Turnables/README.md#120-brass-rods-for-the-ring) | [Drawing](Turnables/Drawings/m2d5x30.png) · [STEP](../Step%20Files/Parts/Housing%20Parts/m2d5x30.step) |
+| m2d5x36 | 120 | 2.5 × 36 mm | [Brass rods of the outer ring](Turnables/README.md#120-brass-rods-for-the-ring) | [Drawing](Turnables/Drawings/m2d5x36.png) · [STEP](../Step%20Files/Parts/Housing%20Parts/m2d5x36.step) |
 | Tick2_rod | 1 | 11.4 and 6 mm, 32.7 mm long | [Shaft of the needle](Turnables/README.md#the-shaft-of-the-needle) | [Drawing](Turnables/Drawings/Tick2_rod.png) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Tick2_rod.step) |
 | Tick_2 | 1 | 3 × 90 mm | [The needle](Turnables/README.md#the-needle) | [Drawing](Turnables/Drawings/Tick_2.png) · [STEP](../Step%20Files/Parts/Cycloidal%20Parts/Tick_2.step) |
 
@@ -158,18 +158,16 @@ Besides the parts from the [hardware list](../../README.md#hardware) you need a 
 2. **Motor 1's gear shaft:** open the four small holes in the 33 teeth gear, they are covered by a 0.6 mm skin. Join it to the 16 teeth gear with four pins and a little glue. Press a **4 × 15** shaft into the front and the **5 × 10.9** shaft into the back.
 3. **Motor 2's gear shaft:** press a **4 × 15** shaft into the front and the **4 × 10** shaft into the back.
 4. Glue a **4 × 2** magnet into the back of the 35 teeth gear and one into the needle gear, with a little B7000. They have to be the **diametric** kind.
-5. Push the needle's shaft into its gear and fix it on its flat with an **M3** set screw, 4 mm long at most. Then push all gears into their bearings on the holder. The [gear map](../../Pictures/Labelled%20Pictures/README.md#the-gears) shows which one goes where.
-6. Press the two **NMB 694** into the face from the front and the **MR106ZZ** into the back of the top housing. Slide a 4 × 6 × 0.2 washer onto the front end of both gear shafts.
-7. Screw the three **M3 × 6** standoffs into the embedded nuts, with a 3 × 7 × 0.5 washer under each and one on top.
-8. Lower the holder with all its gears onto the standoffs. Turn the gears a little on the way, so the helical teeth slide into each other. Fix it with three **M3 × 6** countersunk screws.
-9. Put the hub and the copper needle on the needle's shaft.
+5. Push the needle's shaft through the two **626** from the front. Put the needle gear onto its end from the back and fix it on the flat with an **M3** set screw, 4 mm long at most.
+6. Push the other gears into their bearings on the holder. The [gear map](../../Pictures/Labelled%20Pictures/README.md#the-gears) shows which one goes where.
+7. Press the two **NMB 694** into the face from the front and the **MR106ZZ** into the back of the top housing. Slide a 4 × 6 × 0.2 washer onto the front end of both gear shafts.
+8. Screw the three **M3 × 6** standoffs into the embedded nuts, with a 3 × 7 × 0.5 washer under each and one on top.
+9. Lower the holder with its gears onto the standoffs. Turn the gears a little on the way, so the helical teeth slide into each other and the needle gear slides into its bearing. Fix it with three **M3 × 6** countersunk screws.
+10. Push the copper needle through the hole in the head of its shaft, with 65 mm on the side that points. If it's loose, a tiny drop of B7000 holds it.
 
 | Gears on their holder | In the meter | Cut through a standoff |
 | :---: | :---: | :---: |
 | <a href="../../Pictures/Real%20Pictures/Building%20It/Gears_on_the_Back_Bearing_Holder.png"><img src="../../Pictures/Thumbnails/Gears_on_the_Back_Bearing_Holder.jpg" width="260" alt="The back bearing holder in a hand, with all gears in their bearings"/></a> | <a href="../../Pictures/Real%20Pictures/Meter/Back.jpg"><img src="../../Pictures/Thumbnails/Back.jpg" width="260" alt="The back of the mechanism with the back bearing holder on it"/></a> | <a href="../../Pictures/Cross%20Sections/Back_Bearing_Holder_Screw.png"><img src="../../Pictures/Cross%20Sections/Back_Bearing_Holder_Screw.png" width="370" alt="Cut through one of the three screws of the back bearing holder"/></a> |
-
-> [!TIP]
-> Is your needle shaft one piece with its head? Then it only goes in from the front. Push it through the two 626, fix the needle gear on its end with the set screw, and let that gear slide into its bearing when you lower the holder.
 
 ### 6. Back housing
 
