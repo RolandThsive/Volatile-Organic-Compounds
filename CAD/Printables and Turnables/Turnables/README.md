@@ -200,6 +200,10 @@ The only part that really wants a lathe. Start with a **12 mm rod** of aluminium
 
 The one with 25.7 mm as a STEP file, if somebody else turns it for you: [Tick2_rod_Long.step](../../Miscellaneous%20Stuff/Tick2_rod_Long.step).
 
+**All the steps as a 3D animation**, on the lathe and the bench drill, in five parts: [Tick2_rod_Making_AllParts_compressed.glb](../../GLTF%20Files/3D_models/Tick2_rod_Making_AllParts_compressed.glb). GitHub can't show it, but [the viewer can](../../GLTF%20Files/README.md#how-to-look-at-them).
+
+<a href="../../GLTF%20Files/3D_models/Tick2_rod_Making_AllParts_compressed.glb"><img src="../../GLTF%20Files/Posters/Tick2_rod_Making_AllParts_compressed.webp" width="520" alt="3D model of a mini lathe and a bench drill on a wooden table, with a brass rod, the needle and its gear"/></a>
+
 <table>
 <tr>
 <td width="50%" valign="top"><b>1. Turn the head</b><br><a href="Pictures/Needle_Shaft_1_Head.png"><img src="Pictures/Needle_Shaft_1_Head.png" width="100%" alt="The tool turns a 12 mm rod down to 11.4 mm"/></a><br>Let 45 mm stick out and face the end. Turn 36 mm of it down to <b>11.4 mm</b>.</td>

@@ -1,6 +1,6 @@
 # 3D models for the web
 
-33 GLB models: the whole meter, its mechanism, every housing part, every bearing, the board, and how the shafts and rods are made. They are the ones from the blog post, and most of them move.
+34 GLB models: the whole meter, its mechanism, every housing part, every bearing, the board, and how the shafts and rods are made. They are the ones from the blog post, and most of them move.
 
 [Back to the main README](../../README.md) · [STEP files](../Step%20Files) · [STL files and printing](../Printables%20and%20Turnables/README.md)
 
@@ -83,15 +83,15 @@ Every ring, cage and ball is its own part, with the real engravings on it. Two a
 
 ## Shafts and rods
 
-The two models with all the tools have one animation for each step.
+The three models with all the tools have one animation for each step.
 
 | Making the 5 mm shafts | Finished roller | Making the 2.5 mm rods |
 | :---: | :---: | :---: |
 | <a href="3D_models/Shaft_Making_AllParts_compressed.glb"><img src="Posters/Shaft_Making_AllParts_compressed.webp" width="250" alt="Making the 5 mm shafts"/></a> | <a href="3D_models/SubSubSubAssembly_625_BearingStack.glb"><img src="Posters/SubSubSubAssembly_625_BearingStack.webp" width="250" alt="A finished roller"/></a> | <a href="3D_models/2d5Shaft_Making_AllParts_compressed.glb"><img src="Posters/2d5Shaft_Making_AllParts_compressed.webp" width="250" alt="Making the 2.5 mm rods"/></a> |
 | Twelve shafts, 17.2 mm long with a flat on one side, one for each roller<br/>[GLB, 14.6 MB](3D_models/Shaft_Making_AllParts_compressed.glb) | Shaft, SKF 625, 0.3 mm washer and the big head screw<br/>[GLB, 5.1 MB](3D_models/SubSubSubAssembly_625_BearingStack.glb) | 120 brass rods for the outer ring, 36 mm long<br/>[GLB, 5.9 MB](3D_models/2d5Shaft_Making_AllParts_compressed.glb) |
-| **Finished rod** |  |  |
-| <a href="3D_models/2d5X36_Shaft.glb"><img src="Posters/2d5X36_Shaft.webp" width="250" alt="A finished rod"/></a> |  |  |
-| Brass, 2.5 x 36 mm<br/>[GLB, 0.1 MB](3D_models/2d5X36_Shaft.glb) |  |  |
+| **Finished rod** | **Making the needle shaft** |  |
+| <a href="3D_models/2d5X36_Shaft.glb"><img src="Posters/2d5X36_Shaft.webp" width="250" alt="A finished rod"/></a> | <a href="3D_models/Tick2_rod_Making_AllParts_compressed.glb"><img src="Posters/Tick2_rod_Making_AllParts_compressed.webp" width="250" alt="Making the needle shaft on a lathe and a bench drill"/></a> |  |
+| Brass, 2.5 x 36 mm<br/>[GLB, 0.1 MB](3D_models/2d5X36_Shaft.glb) | The Tick2 rod: turned from a 12 mm brass rod, then drilled, filed and put together with the needle and its gear<br/>[GLB, 3.5 MB](3D_models/Tick2_rod_Making_AllParts_compressed.glb) |  |
 
 ---
 
