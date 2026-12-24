@@ -19,6 +19,12 @@ STEP files of things that aren't part of the VOC Meter, but show how it's made: 
 
 ## The lathe
 
+<a href="Lathe_Detailed.step"><img src="Pictures/Lathe_Detailed.png" width="620" alt="The whole lathe with its panel, handwheels, tool post and tailstock"/></a>
+
+**[Lathe_Detailed.step](Lathe_Detailed.step)** is the one from the [3D animation](../Printables%20and%20Turnables/Turnables/README.md#the-shaft-of-the-needle): with a panel, handwheels, a tool post for four tools and a live centre. The jaws are open for a 12 mm rod.
+
+The rest is the simpler lathe from the pictures, whole and in pieces:
+
 <table>
 <tr>
 <td width="33%" valign="top"><a href="Lathe_Complete.step"><img src="Pictures/Lathe_Complete.png" width="100%" alt="Lathe_Complete"/></a><br><a href="Lathe_Complete.step"><b>Lathe_Complete.step</b></a><br>The whole lathe with a turning tool and a 2.5 mm drill, 47 bodies</td>
