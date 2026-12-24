@@ -2,7 +2,7 @@
 
 33 GLB models: the whole meter, its mechanism, every housing part, every bearing, the board, and how the shafts and rods are made. They are the ones from the blog post, and most of them move.
 
-[Back to the main README](../../README.md) · [STEP files](../Step%20Files) · [STL files and printing](../STL%20Files/README.md)
+[Back to the main README](../../README.md) · [STEP files](../Step%20Files) · [STL files and printing](../Printables%20and%20Turnables/README.md)
 
 ---
 

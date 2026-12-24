@@ -1,8 +1,8 @@
 # Labelled pictures
 
-What every part is called and what it does. The names are also the names of the [STEP](../../CAD/Step%20Files) and [STL](../../CAD/STL%20Files) files.
+What every part is called and what it does. The names are also the names of the [STEP](../../CAD/Step%20Files) and [STL](../../CAD/Printables%20and%20Turnables) files.
 
-[Back to the main README](../../README.md) · [Cross-sections](../Cross%20Sections/README.md) · [Printing and assembly](../../CAD/STL%20Files/README.md) · [Electronics](../../Electronics/README.md)
+[Back to the main README](../../README.md) · [Cross-sections](../Cross%20Sections/README.md) · [Printing and assembly](../../CAD/Printables%20and%20Turnables/README.md) · [Electronics](../../Electronics/README.md)
 
 ---
 

@@ -118,7 +118,7 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 
 | Guide | What's in it |
 | :--- | :--- |
-| [**Printing and assembly**](CAD/STL%20Files/README.md) | What to print, where to pause, how to make the shafts and rods, and how it goes together |
+| [**Printing and assembly**](CAD/Printables%20and%20Turnables/README.md) | What to print, where to pause, how to make the shafts and rods, and how it goes together |
 | [**Electronics**](Electronics/README.md) | The board, its parts list, how to order and solder it |
 | [**Firmware**](Firmware/README.md) | Flashing, the set-up in four questions, all commands |
 
@@ -135,28 +135,28 @@ The full write-up with interactive 3D models will be on the blog: [RO'H'BOTS](ht
 
 | Part | Qty | What it does | Files |
 | :--- | :---: | :--- | :---: |
-| TopHousing | 1 | The face, and the part that carries the whole mechanism | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/TopHousing.step) · [STL](CAD/STL%20Files/Housing%20Parts/TopHousing.stl) |
-| BackHousing | 1 | Closes the back, holds the main board and the magnets | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/BackHousing.step) · [STL](CAD/STL%20Files/Housing%20Parts/BackHousing.stl) |
-| OuterRing | 1 | Frames the glass, with 120 grooves for the brass rods | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/OuterRing.step) · [STL](CAD/STL%20Files/Housing%20Parts/OuterRing.stl) |
-| BackBearing_Holder | 1 | Holds the back ends of all gear shafts | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/BackBearing_Holder.step) · [STL](CAD/STL%20Files/Housing%20Parts/BackBearing_Holder.stl) |
-| PogoPin_2P_Holder | 2 | Hold the female motor connectors | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/PogoPin_2P_Holder.step) · [STL](CAD/STL%20Files/Housing%20Parts/PogoPin_2P_Holder.stl) |
-| MotorUnit1Holder | 1 | Holds the triangle's motor | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/MotorUnit1Holder.step) · [STL](CAD/STL%20Files/Housing%20Parts/MotorUnit1Holder.stl) |
-| MotorUnit2Holder | 1 | Holds the needle's motor | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/MotorUnit2Holder.step) · [STL](CAD/STL%20Files/Housing%20Parts/MotorUnit2Holder.stl) |
-| 3dPrintHelper_M2Nut | 4 | Shell around an M2 nut, goes into the back housing during the print | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/3dPrintHelper_M2Nut.step) · [STL](CAD/STL%20Files/Housing%20Parts/3dPrintHelper_M2Nut.stl) |
-| Output_disc | 1 | Carries the ten pins and the triangle. One print with its 105 teeth gear | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Output_disc.step) + [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.step) · [STL](CAD/STL%20Files/Cycloidal%20Parts/Output_disc.stl) |
-| Cycloid | 1 | 11 lobes, rolls through the twelve rollers | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Cycloid.step) · [STL](CAD/STL%20Files/Cycloidal%20Parts/Cycloid.stl) |
-| ECC_Shaft | 1 | The eccentric in the middle | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/ECC_Shaft.step) · [STL](CAD/STL%20Files/Cycloidal%20Parts/ECC_Shaft.stl) |
-| Tick_1 | 1 | The triangle | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Tick_1.step) · [STL](CAD/STL%20Files/Cycloidal%20Parts/Tick_1.stl) |
-| MG1_Spur gear (14 teeth) | 1 | Helical, on the triangle's motor | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.step) · [STL](CAD/STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.stl) |
-| MG1_Spur gear (16 teeth) | 1 | Helical, on the triangle's gear shaft | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.step) · [STL](CAD/STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.stl) |
-| MG1_Spur gear (33 and 11 teeth) | 1 | 33 turn the output disc, 11 turn the encoder gear | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) + [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) · [STL](CAD/STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) |
-| MG1_Spur gear (35 teeth) | 1 | Encoder gear of the triangle, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step) · [STL](CAD/STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl) |
-| MG2_Spur gear (14 teeth) | 1 | Helical, on the needle's motor | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [STL](CAD/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) |
-| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) + [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [STL](CAD/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) |
-| MG2_Spur gear (44 teeth) | 1 | Idler | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [STL](CAD/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) |
-| MG2_ALTSpur gear (25 teeth) | 1 | On the needle shaft, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) · [STL](CAD/STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) |
+| TopHousing | 1 | The face, and the part that carries the whole mechanism | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/TopHousing.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/TopHousing.stl) |
+| BackHousing | 1 | Closes the back, holds the main board and the magnets | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/BackHousing.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/BackHousing.stl) |
+| OuterRing | 1 | Frames the glass, with 120 grooves for the brass rods | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/OuterRing.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/OuterRing.stl) |
+| BackBearing_Holder | 1 | Holds the back ends of all gear shafts | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/BackBearing_Holder.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/BackBearing_Holder.stl) |
+| PogoPin_2P_Holder | 2 | Hold the female motor connectors | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/PogoPin_2P_Holder.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/PogoPin_2P_Holder.stl) |
+| MotorUnit1Holder | 1 | Holds the triangle's motor | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/MotorUnit1Holder.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/MotorUnit1Holder.stl) |
+| MotorUnit2Holder | 1 | Holds the needle's motor | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/MotorUnit2Holder.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/MotorUnit2Holder.stl) |
+| 3dPrintHelper_M2Nut | 4 | Shell around an M2 nut, goes into the back housing during the print | [STEP](CAD/Step%20Files/Parts/Housing%20Parts/3dPrintHelper_M2Nut.step) · [STL](CAD/Printables%20and%20Turnables/Housing%20Parts/3dPrintHelper_M2Nut.stl) |
+| Output_disc | 1 | Carries the ten pins and the triangle. One print with its 105 teeth gear | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Output_disc.step) + [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Cycloidal%20Parts/Output_disc.stl) |
+| Cycloid | 1 | 11 lobes, rolls through the twelve rollers | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Cycloid.step) · [STL](CAD/Printables%20and%20Turnables/Cycloidal%20Parts/Cycloid.stl) |
+| ECC_Shaft | 1 | The eccentric in the middle | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/ECC_Shaft.step) · [STL](CAD/Printables%20and%20Turnables/Cycloidal%20Parts/ECC_Shaft.stl) |
+| Tick_1 | 1 | The triangle | [STEP](CAD/Step%20Files/Parts/Cycloidal%20Parts/Tick_1.step) · [STL](CAD/Printables%20and%20Turnables/Cycloidal%20Parts/Tick_1.stl) |
+| MG1_Spur gear (14 teeth) | 1 | Helical, on the triangle's motor | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.stl) |
+| MG1_Spur gear (16 teeth) | 1 | Helical, on the triangle's gear shaft | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.stl) |
+| MG1_Spur gear (33 and 11 teeth) | 1 | 33 turn the output disc, 11 turn the encoder gear | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) + [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) |
+| MG1_Spur gear (35 teeth) | 1 | Encoder gear of the triangle, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl) |
+| MG2_Spur gear (14 teeth) | 1 | Helical, on the needle's motor | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) |
+| MG2_Spur gear (25 and 16 teeth) | 1 | The needle's gear shaft | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) + [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) |
+| MG2_Spur gear (44 teeth) | 1 | Idler | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) |
+| MG2_ALTSpur gear (25 teeth) | 1 | On the needle shaft, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) |
 
-Sizes, settings and weights are in [Printing and assembly](CAD/STL%20Files/README.md#what-to-print). It's about 500 g of PETG.
+Sizes, settings and weights are in [Printing and assembly](CAD/Printables%20and%20Turnables/README.md#what-to-print). It's about 500 g of PETG.
 
 ### Bearings
 
@@ -196,15 +196,15 @@ Sizes, settings and weights are in [Printing and assembly](CAD/STL%20Files/READM
 | Washer 4 × 6 × 0.3 mm | **2** | Under the triangle |
 | Washer 5 × 10 × 0.3 mm | **12** | Behind the rollers |
 | Washer 3 × 7 × 0.5 mm | **6** | Above and below the M3 × 6 standoffs |
-| Aluminium shaft 5 × 20 mm, M3 thread | **12** | Rollers, [shortened to 17.2 mm](CAD/STL%20Files/README.md#twelve-shafts-for-the-rollers) |
+| Aluminium shaft 5 × 20 mm, M3 thread | **12** | Rollers, [shortened to 17.2 mm](CAD/Printables%20and%20Turnables/README.md#twelve-shafts-for-the-rollers) |
 | Shaft 4 × 20 mm, M2 thread | **10** | Output pins |
 | Shaft 4 × 15 mm | **2** | Front ends of the gear shafts |
 | Shaft 4 × 10 mm | **1** | Back end of the needle's gear shaft |
 | Shaft 4 × 5 mm | **2** | Tips of the motor gears |
 | Shaft 5 × 10.9 mm | **1** | Back end of the triangle's gear shaft |
-| Brass rod 2.5 × 300 mm | **18** | Outer ring, [cut into 120 pieces of 36 mm](CAD/STL%20Files/README.md#120-brass-rods-for-the-ring) |
+| Brass rod 2.5 × 300 mm | **18** | Outer ring, [cut into 120 pieces of 36 mm](CAD/Printables%20and%20Turnables/README.md#120-brass-rods-for-the-ring) |
 | Copper rod 3 × 90 mm | **1** | The needle |
-| Rod 6 mm | **1** | [Shaft of the needle](CAD/STL%20Files/README.md#the-needle-and-its-shaft) |
+| Rod 6 mm | **1** | [Shaft of the needle](CAD/Printables%20and%20Turnables/README.md#the-needle-and-its-shaft) |
 | Glass dome 150 mm, 15.8 mm high | **1** | Glued onto the face |
 | Neodymium magnet 15 × 5 mm | **9** | Hold the meter on the AQI Board |
 | Diametric magnet 4 × 2 mm | **2** | Encoders |
@@ -228,7 +228,7 @@ Sizes, settings and weights are in [Printing and assembly](CAD/STL%20Files/READM
 Volatile-Organic-Compounds/
 ├── CAD/
 │   ├── Step Files/           # Every part and assembly
-│   ├── STL Files/            # Ready to print, with the Bambu 3MF files. Printing and assembly guide
+│   ├── Printables and Turnables/   # Everything you make: Bambu 3MF files, STLs. Printing and assembly guide
 │   ├── GLTF Files/           # 33 models for the web, with a viewer
 │   └── Blender Projects/     # Whole meter (rigged), main board, vice
 ├── Electronics/

@@ -2,7 +2,7 @@
 
 One board does everything: it smells the air, turns the two motors, reads where the ticks are and talks to the AQI Board.
 
-[Back to the main README](../README.md) · [Firmware](../Firmware/README.md) · [Printing and assembly](../CAD/STL%20Files/README.md)
+[Back to the main README](../README.md) · [Firmware](../Firmware/README.md) · [Printing and assembly](../CAD/Printables%20and%20Turnables/README.md)
 
 ---
 
