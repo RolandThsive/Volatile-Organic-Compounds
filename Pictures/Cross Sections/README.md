@@ -2,7 +2,7 @@
 
 The VOC Meter, cut open. Every drawing is a real cut through the CAD model of the finished meter, so each bearing, washer and screw is exactly where it sits in reality. The front is always at the top.
 
-[Back to the main README](../../README.md) · [Labelled pictures](../Labelled%20Pictures/README.md) · [Printing and assembly](../../CAD/Printables%20and%20Turnables/README.md)
+[Back to the main README](../../README.md) · [Labelled pictures](../Labelled%20Pictures/README.md) · [Printables and Turnables](../../CAD/Printables%20and%20Turnables/README.md)
 
 Most names in the drawings are also the names of the [STEP](../../CAD/Step%20Files) and [STL](../../CAD/Printables%20and%20Turnables) files.
 

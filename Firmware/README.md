@@ -2,7 +2,7 @@
 
 The program measures VOCs and NOx once per second and moves the two ticks to the right numbers, without a sound. It finds out by itself which motor turns which tick, and which way round it is plugged in. You never have to touch a motor direction in the code.
 
-[Back to the main README](../README.md) · [Electronics](../Electronics/README.md) · [Printing and assembly](../CAD/Printables%20and%20Turnables/README.md)
+[Back to the main README](../README.md) · [Electronics](../Electronics/README.md) · [Printables and Turnables](../CAD/Printables%20and%20Turnables/README.md)
 
 > [!NOTE]
 > This program is compiled for the ESP32-C3 and tested on a simulated meter: every way to plug in the motors, different motors, loose gears, jammed ticks, dead sensors, bad wires and a hub. It has **not run on the real meter yet**, because the board still has to be soldered.

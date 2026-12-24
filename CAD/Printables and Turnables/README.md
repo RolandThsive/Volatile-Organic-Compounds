@@ -1,4 +1,4 @@
-# Printing and Assembly
+# Printables and Turnables
 
 From the files in this folder to a finished VOC Meter: what to print, where to pause, how to make the shafts and rods, and how it all goes together.
 
@@ -44,6 +44,9 @@ Everything was printed in PETG on a Bambu Lab A1 mini, with a 0.4 mm nozzle and 
 | MG2_Spur gear (25 and 16 teeth) | 1 | 22 × 22 × 24 mm | 2, 100 % | Yes | 4.6 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
 | MG2_Spur gear (44 teeth) | 1 | 37 × 37 × 7.8 mm | 2, 100 % | No | 4.1 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
 | MG2_ALTSpur gear (25 teeth) | 1 | 22 × 22 × 8.1 mm | 2, 100 % | No | 1.5 g | [STL](Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) · [3MF](Bambu%203MF%20files/Motor2_GearStack.3mf) |
+| MG2_Spur gear (25 teeth) | instead | 22 × 22 × 8.6 mm | 2, 100 % | From the bed | 1.7 g | [STL](Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) |
+
+**One of the two needle gears is enough.** The ALT version has a set screw and belongs on a needle shaft with a [25.7 mm long thin part](Turnables/README.md#the-shaft-of-the-needle). The plain one is only pushed on and fits the 22.8 mm of the STEP file.
 
 That's about 500 g of PETG, plus 17 g for the supports of the top housing.
 
@@ -99,43 +102,11 @@ These heights are for 0.2 mm layers, and each one is the first layer printed **a
 
 ## Making the shafts and rods
 
-This is the part with a LOT of filing.
+28 shafts, 120 brass rods, the needle and its shaft. They have their own page, with a drawing of each one and a picture of every step, on a lathe or without one: **[Turnables](Turnables/README.md)**.
 
-| The finalizer jigs and a brass rod | File in the vice |
+| Every shaft in its own colour | Made on a lathe, or with a vice and a bench drill |
 | :---: | :---: |
-| <a href="../../Pictures/Real%20Pictures/Shafts%20and%20Rods/Finalizer_Jigs_and_Brass_Rod.jpg"><img src="../../Pictures/Thumbnails/Finalizer_Jigs_and_Brass_Rod.jpg" width="330" alt="Three finalizer jigs with a rod in each, next to a long brass rod"/></a> | <a href="../../Pictures/Real%20Pictures/Shafts%20and%20Rods/Vice_File_and_Outer_Ring.jpg"><img src="../../Pictures/Thumbnails/Vice_File_and_Outer_Ring.jpg" width="330" alt="A half-round file clamped in a vice with its flat side up"/></a> |
-
-### Twelve shafts for the rollers
-
-They are 17.2 mm long with a flat on one side. Nobody sells that, so they are made from 5 × 20 mm aluminium shafts with an M3 thread inside. The jig for it is `Shaft_Shaper_5mm`.
-
-1. **Length.** Put the shaft into the jig and the jig into a vice. Saw off what sticks out with a jeweller's saw, then file it flush with a half-round file. Now it's exactly as long as the top housing is thick.
-2. **Flat.** Lay the jig on its side. The wall of the shaft peeks out of a window, and that has to go. Use the half-round file first, then the needle files, until the jig doesn't let you go any further.
-3. **Bearing.** Push the shaft out with a pin punch. Hold an SKF 625 on the jaw of the vice with a magnet and press the shaft in with the vice, slow and straight, until its end is flush with the bearing.
-
-Then do that eleven more times. Without the flat, the shaft would end up 0.9 mm inside the big bearing. With it, the shaft sits exactly against the bearing and can't turn any more.
-
-> [!WARNING]
-> Never hammer a bearing.
-
-### 120 brass rods for the ring
-
-They are 2.5 mm thick and 36 mm long. The jig is `Rod_Finalizer_2d5mm`: two halves, six M2 × 12 screws and six M2 nuts.
-
-1. **Cut.** Cut each 300 mm rod into 7 pieces, a few millimeters too long.
-2. **Clamp.** Put a piece between the two halves and tighten the screws. The back of the jig is round and goes straight into the chuck of a bench drill.
-3. **File.** Clamp a half-round file in the vice under the drill, flat side up. Lower the spinning rod onto it until the jig almost touches the file. Turn the rod around and do the other end.
-
-The jig is 35.8 mm long, so the rod comes out at 36 mm. No measuring needed. Print two or three jigs, that saves a lot of time.
-
-> [!WARNING]
-> Wear safety glasses for this one.
-
-### The needle and its shaft
-
-- **The needle** is a copper rod, 3 mm thick and 90 mm long, pointed at both ends.
-- **Its shaft** is best turned on a lathe, like [`Tick2_rod.step`](../Step%20Files/Parts/Cycloidal%20Parts/Tick2_rod.step), but with the thin part **25.7 instead of 22.8 mm** long, because the printed needle gear grips it 5 mm deep. The last 3 mm need a flat, 1.5 mm deep, for the set screw in the gear.
-- **No lathe?** Take a 6 mm rod with the same flat, and a printed hub with two holes: one for the rod with a set screw, one for the needle. [`Tick2_rod_Long.stl`](Cycloidal%20Parts/Tick2_rod_Long.stl) is the whole shaft for printing, but nobody has tested it yet.
+| <a href="Turnables/README.md#where-they-go"><img src="Turnables/Pictures/Where_They_Go_Front.png" width="420" alt="See-through mechanism with every shaft in its own colour"/></a> | <a href="Turnables/README.md#the-lathe"><img src="Turnables/Pictures/Needle_Shaft_2_Thin_Part.png" width="420" alt="The shaft of the needle in the chuck of a lathe"/></a> |
 
 ---
 

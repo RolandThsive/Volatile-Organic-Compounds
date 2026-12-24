@@ -118,7 +118,8 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 
 | Guide | What's in it |
 | :--- | :--- |
-| [**Printing and assembly**](CAD/Printables%20and%20Turnables/README.md) | What to print, where to pause, how to make the shafts and rods, and how it goes together |
+| [**Printables and Turnables**](CAD/Printables%20and%20Turnables/README.md) | Everything you make for this meter, and how it goes together |
+| [**Turnables**](CAD/Printables%20and%20Turnables/Turnables/README.md) | A drawing of every shaft and rod, and how to make them with pictures of every step |
 | [**Electronics**](Electronics/README.md) | The board, its parts list, how to order and solder it |
 | [**Firmware**](Firmware/README.md) | Flashing, the set-up in four questions, all commands |
 
@@ -156,7 +157,7 @@ The full write-up with interactive 3D models will be on the blog: [RO'H'BOTS](ht
 | MG2_Spur gear (44 teeth) | 1 | Idler | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) |
 | MG2_ALTSpur gear (25 teeth) | 1 | On the needle shaft, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) |
 
-Sizes, settings and weights are in [Printing and assembly](CAD/Printables%20and%20Turnables/README.md#what-to-print). It's about 500 g of PETG.
+Sizes, settings and weights are in [Printables and Turnables](CAD/Printables%20and%20Turnables/README.md#what-to-print). It's about 500 g of PETG.
 
 ### Bearings
 
@@ -196,15 +197,15 @@ Sizes, settings and weights are in [Printing and assembly](CAD/Printables%20and%
 | Washer 4 × 6 × 0.3 mm | **2** | Under the triangle |
 | Washer 5 × 10 × 0.3 mm | **12** | Behind the rollers |
 | Washer 3 × 7 × 0.5 mm | **6** | Above and below the M3 × 6 standoffs |
-| Aluminium shaft 5 × 20 mm, M3 thread | **12** | Rollers, [shortened to 17.2 mm](CAD/Printables%20and%20Turnables/README.md#twelve-shafts-for-the-rollers) |
-| Shaft 4 × 20 mm, M2 thread | **10** | Output pins |
-| Shaft 4 × 15 mm | **2** | Front ends of the gear shafts |
-| Shaft 4 × 10 mm | **1** | Back end of the needle's gear shaft |
-| Shaft 4 × 5 mm | **2** | Tips of the motor gears |
-| Shaft 5 × 10.9 mm | **1** | Back end of the triangle's gear shaft |
-| Brass rod 2.5 × 300 mm | **18** | Outer ring, [cut into 120 pieces of 36 mm](CAD/Printables%20and%20Turnables/README.md#120-brass-rods-for-the-ring) |
-| Copper rod 3 × 90 mm | **1** | The needle |
-| Rod 6 mm | **1** | [Shaft of the needle](CAD/Printables%20and%20Turnables/README.md#the-needle-and-its-shaft) |
+| Aluminium shaft 5 × 20 mm, M3 thread | **12** | Rollers, [shortened to 17.2 mm](CAD/Printables%20and%20Turnables/Turnables/README.md#twelve-shafts-for-the-rollers) |
+| Shaft 4 × 20 mm, M2 thread | **10** | [Output pins](CAD/Printables%20and%20Turnables/Turnables/README.md#ten-output-pins) |
+| Shaft 4 × 15 mm | **2** | [Front ends of the gear shafts](CAD/Printables%20and%20Turnables/Turnables/README.md#straight-shafts) |
+| Shaft 4 × 10 mm | **1** | [Back end of the needle's gear shaft](CAD/Printables%20and%20Turnables/Turnables/README.md#straight-shafts) |
+| Shaft 4 × 5 mm | **2** | [Tips of the motor gears](CAD/Printables%20and%20Turnables/Turnables/README.md#straight-shafts) |
+| Shaft 5 × 10.9 mm | **1** | [Back end of the triangle's gear shaft](CAD/Printables%20and%20Turnables/Turnables/README.md#straight-shafts) |
+| Brass rod 2.5 × 300 mm | **18** | Outer ring, [cut into 120 pieces of 36 mm](CAD/Printables%20and%20Turnables/Turnables/README.md#120-brass-rods-for-the-ring) |
+| Copper rod 3 × 90 mm | **1** | [The needle](CAD/Printables%20and%20Turnables/Turnables/README.md#the-needle) |
+| Rod 12 mm, 60 mm long | **1** | [Shaft of the needle](CAD/Printables%20and%20Turnables/Turnables/README.md#the-shaft-of-the-needle), turned. Or a 6 mm rod and a printed hub |
 | Glass dome 150 mm, 15.8 mm high | **1** | Glued onto the face |
 | Neodymium magnet 15 × 5 mm | **9** | Hold the meter on the AQI Board |
 | Diametric magnet 4 × 2 mm | **2** | Encoders |
@@ -228,7 +229,10 @@ Sizes, settings and weights are in [Printing and assembly](CAD/Printables%20and%
 Volatile-Organic-Compounds/
 ├── CAD/
 │   ├── Step Files/           # Every part and assembly
-│   ├── Printables and Turnables/   # Everything you make: Bambu 3MF files, STLs. Printing and assembly guide
+│   ├── Printables and Turnables/   # Everything you make, and how it goes together
+│   │   ├── Bambu 3MF files/  # Ready to print, with settings, supports and pauses
+│   │   ├── Turnables/        # Drawings of all shafts and rods, and how to make them
+│   │   └── ...               # The same parts as STL files
 │   ├── GLTF Files/           # 33 models for the web, with a viewer
 │   └── Blender Projects/     # Whole meter (rigged), main board, vice
 ├── Electronics/
