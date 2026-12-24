@@ -235,7 +235,8 @@ Volatile-Organic-Compounds/
 │   │   ├── Turnables/        # Drawings of all shafts and rods, and how to make them
 │   │   └── ...               # The same parts as STL files
 │   ├── GLTF Files/           # 33 models for the web, with a viewer
-│   └── Blender Projects/     # Whole meter (rigged), main board, vice
+│   ├── Blender Projects/     # Whole meter (rigged), main board, vice
+│   └── Miscellaneous Stuff/  # The lathe and its tools as STEP files, for the pictures in the guides
 ├── Electronics/
 │   ├── TheMainBoard/         # KiCad project
 │   ├── Gerbers/              # ZIP file to order the board

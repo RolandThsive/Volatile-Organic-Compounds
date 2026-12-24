@@ -51,7 +51,7 @@ By hand, without force and without play. So buy **ground rod** (silver steel, or
 
 ## The lathe
 
-A small one is enough. Everything here fits into a mini lathe.
+A small one is enough. Everything here fits into a mini lathe. The one in the pictures is in [Miscellaneous Stuff](../../Miscellaneous%20Stuff/README.md), as STEP files.
 
 <a href="Pictures/Lathe.png"><img src="Pictures/Lathe.png" width="100%" alt="A small lathe with names: headstock, three-jaw chuck, your part, turning tool, tool post, twist drill, drill chuck, tailstock and bed"/></a>
 
@@ -197,6 +197,8 @@ The jig is two printed halves, six M2 × 12 screws and six M2 nuts. It turns a b
 The only part that really wants a lathe. Start with a **12 mm rod** of aluminium, brass or steel.
 
 **25.7 or 22.8 mm?** The thin part is 25.7 mm long for the gear that comes with the 3MF file, `MG2_ALTSpur gear (25 teeth)`. It grips the shaft 5 mm deep and has a set screw. In the STEP file it's 22.8 mm, that fits the plain [`MG2_Spur gear (25 teeth)`](../Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl), which is only pushed or glued on.
+
+The one with 25.7 mm as a STEP file, if somebody else turns it for you: [Tick2_rod_Long.step](../../Miscellaneous%20Stuff/Tick2_rod_Long.step).
 
 <table>
 <tr>
