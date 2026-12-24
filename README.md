@@ -89,7 +89,7 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 | **Main board, front** | **Main board, back** | **Cycloid** |
 | <img src="Pictures/Renders/Assemblies/SubSub_Assemblies/SubSubAssembly_VOC_MainBoard.jpg" width="260" alt="Render of the main board from the front"/> | <img src="Pictures/Renders/Assemblies/SubSub_Assemblies/SubSubAssembly_VOC_MainBoard_Back.jpg" width="260" alt="Render of the main board from the back"/> | <img src="Pictures/Renders/Parts/Cycloidal%20Parts/Cycloid.jpg" width="260" alt="Render of the cycloid"/> |
 
-*Every part has a render with the same name as its STEP file, in the same folders, under [`Pictures/Renders`](Pictures/Renders).*
+*Every part has two pictures with the same name as its STEP file, in the same folders: rendered in Blender under [`Pictures/Renders`](Pictures/Renders), and in clean CAD style from FreeCAD under [`Pictures/FreeCAD Renders`](Pictures/FreeCAD%20Renders).*
 
 </div>
 
@@ -243,7 +243,8 @@ Volatile-Organic-Compounds/
 │   └── Testing Programs/     # Board tester, hub example
 ├── Pictures/
 │   ├── Real Pictures/        # Photos
-│   ├── Renders/              # Same folders and names as CAD/Step Files
+│   ├── Renders/              # From Blender, same folders and names as CAD/Step Files
+│   ├── FreeCAD Renders/      # The same again in CAD style, from FreeCAD
 │   ├── Cross Sections/       # The meter, cut open
 │   ├── Labelled Pictures/    # Exploded view, gear map
 │   ├── Animations/
