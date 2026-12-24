@@ -4,7 +4,7 @@ All 13 Bambu Studio files of the VOC Meter, one by one: what's on the plate, whi
 
 [Back to Printables and Turnables](../README.md) · [Main README](../../../README.md) · [Turnables](../Turnables/README.md) · [Putting it together](../README.md#putting-it-together)
 
-**On this page:** [All files](#all-files) · [Before the first print](#before-the-first-print) · [Settings](#settings) · [Supports and the marker](#supports-and-the-marker) · [Pauses](#pauses)
+**On this page:** [All files](#all-files) · [All plates in one file](#all-plates-in-one-file) · [Before the first print](#before-the-first-print) · [Settings](#settings) · [Supports and the marker](#supports-and-the-marker) · [Pauses](#pauses)
 
 **The files:** [1 Nut shells](#1-nut-shells) · [2 Eccentric shaft](#2-eccentric-shaft) · [3 Cycloid](#3-cycloid) · [4 Output disc](#4-output-disc) · [5 Gears of motor 1](#5-gears-of-motor-1) · [6 Gears of motor 2](#6-gears-of-motor-2) · [7 Motor holders](#7-motor-holders) · [8 Connector holders](#8-connector-holders) · [9 Back bearing holder](#9-back-bearing-holder) · [10 Back housing](#10-back-housing) · [11 Top housing](#11-top-housing) · [12 Outer ring](#12-outer-ring) · [13 Triangle](#13-triangle)
 
@@ -33,6 +33,15 @@ The small parts come first, for a reason: they show you if your printer hits the
 | [13](#13-triangle) | Tick_1 | The triangle | 0.3 g | 1, 100 % | No | No | Fast |
 
 That's 500 g of PETG and 17 g of supports.
+
+### All plates in one file
+
+[**VOC_All_Plates.3mf**](VOC_All_Plates.3mf) has all 13 plates in one project, in the same order as the table. Every plate has the name of its file, and the parts, supports and pauses are the same.
+
+Bambu Studio keeps a few settings only once per project, so two things are different from the single files:
+
+- **Plates 1, 3, 7, 9 and 10** still print at 60 mm/s, but with the acceleration, the travel speed and the first layer infill speed of the fast ones. If you want them exactly like in the single files, print those five from there.
+- **The nozzle doesn't cross the walls on any plate.** In the single files that's only set for the cycloid.
 
 ---
 
@@ -106,9 +115,6 @@ Only two files need the black filament: the top housing and the back housing.
 
 Every part is printed solid. The bearings are pressed in, the gears carry their load on a few millimeters of plastic, and the screws cut their own thread.
 
-> [!NOTE]
-> Two files are still saved with other numbers. Change them before you slice: the [nut shells](#1-nut-shells) to 100 % infill, and the [triangle](#13-triangle) to 100 % infill and 1 wall.
-
 ---
 
 ## Supports and the marker
@@ -160,7 +166,7 @@ Each height is the first layer that gets printed **after** the pause, just like 
 | :--- | :--- |
 | **On the plate** | 9 pieces, 6.6 × 5.7 × 3 mm each. The meter needs 4 |
 | **PETG** | 0.6 g, white or black |
-| **In the file** | 2 walls, slow, 60 mm/s, no supports, no pauses. The infill is still saved as 15 %, **set it to 100 %** |
+| **In the file** | 2 walls, 100 % infill, slow, 60 mm/s, no supports, no pauses |
 
 <a href="Pictures/3dPrintHelper_M2Nut_Plate.png"><img src="Pictures/3dPrintHelper_M2Nut_Plate.png" width="560" alt="Nine small hexagon shells on the print plate"/></a>
 
@@ -570,7 +576,7 @@ The long one, and the one where a mistake hurts the most. **Have ready:** the ma
 | :--- | :--- |
 | **On the plate** | 1 piece, 41 × 22 × 1 mm, front side down |
 | **PETG** | 0.3 g, black or gold |
-| **In the file** | Bambu standard, up to 300 mm/s, no supports, no pauses. Still saved with 2 walls and 15 % infill, **set 1 wall and 100 %** |
+| **In the file** | 1 wall, 100 % infill, Bambu standard, up to 300 mm/s, no supports, no pauses |
 
 <a href="Pictures/Tick_1_Plate.png"><img src="Pictures/Tick_1_Plate.png" width="560" alt="The triangle on the print plate"/></a>
 

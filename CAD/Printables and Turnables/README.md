@@ -17,7 +17,7 @@ Everything you make for the VOC Meter, nothing left out: 24 printed pieces, thre
 
 Everything was printed in PETG on a Bambu Lab A1 mini, with a 0.4 mm nozzle and 0.2 mm layers. PETG or nothing. It's 500 g, plus 17 g for the supports of the top housing.
 
-- **Bambu Studio:** open the [3MF files](Bambu%203MF%20files/README.md). They already have the settings, supports and pauses.
+- **Bambu Studio:** open [VOC_All_Plates.3mf](Bambu%203MF%20files/VOC_All_Plates.3mf) with all 13 plates in one project, or the [single files](Bambu%203MF%20files/README.md). They already have the settings, supports and pauses.
 - **Any other slicer:** use the [STL files](STL%20Files). They already lie the right way on the bed, so don't turn them. The [pause heights](Bambu%203MF%20files/README.md#pauses) depend on it.
 
 ### Housing

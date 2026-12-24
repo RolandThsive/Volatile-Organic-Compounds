@@ -158,7 +158,7 @@ The full write-up with interactive 3D models will be on the blog: [RO'H'BOTS](ht
 | MG2_Spur gear (44 teeth) | 1 | Idler | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) |
 | MG2_ALTSpur gear (25 teeth) | 1 | On the needle shaft, with a magnet | [STEP](CAD/Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step) · [STL](CAD/Printables%20and%20Turnables/STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl) |
 
-How to print each of them, with all pauses and pictures: [the 3D prints, file by file](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/README.md). It's about 500 g of PETG.
+How to print each of them, with all pauses and pictures: [the 3D prints, file by file](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/README.md). It's about 500 g of PETG. All 13 plates are also in one Bambu Studio project: [VOC_All_Plates.3mf](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/VOC_All_Plates.3mf).
 
 ### Bearings
 
