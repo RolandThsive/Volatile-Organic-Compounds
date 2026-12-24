@@ -18,19 +18,19 @@ The small parts come first, for a reason: they show you if your printer hits the
 
 | | File | What's on the plate | PETG | Walls, infill | Supports | Pauses | Speed |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| [1](#1-nut-shells) | 3dPrintHelper_M2Nut | 9 nut shells, 4 are needed | 0.6 g | 2, 100 % | No | No | Slow |
-| [2](#2-eccentric-shaft) | ECC_Shaft | The eccentric in the middle | 10 g | 2, 100 % | Yes | 2 | Fast |
-| [3](#3-cycloid) | Cycloid | The wobbling disc | 21 g | 2, 100 % | No | No | Slow |
-| [4](#4-output-disc) | OutputDisc | Output disc with its 105 teeth | 39 g | 2, 100 % | No | No | Fast |
-| [5](#5-gears-of-motor-1) | Motor1_GearStack | 4 gears of the triangle | 9 g | 2, 100 % | 1 gear | 1 | Fast |
-| [6](#6-gears-of-motor-2) | Motor2_GearStack | 4 gears of the needle | 11 g | 2, 100 % | 1 gear | 1 | Fast |
-| [7](#7-motor-holders) | MotorHolders | The two lids of the motors | 1.6 g | 2, 100 % | No | 1 | Slow |
-| [8](#8-connector-holders) | PogoPin_2P_Holder_2pieces | Both holders of the motor connectors | 7 g | 1, 100 % | Yes | 1 | Fast |
-| [9](#9-back-bearing-holder) | BackBearing_Holder | Holds the back ends of all gears | 28 g | 3, 100 % | No | No | Slow |
-| [10](#10-back-housing) | BottomHousing | Back housing, mesh and signature | 121 g | 3, 100 % | Yes | 2 | Slow |
-| [11](#11-top-housing) | TopHousing | The big one with the scale | 208 g + 17 g | 2, 100 % | In the model | 3 | Fast |
-| [12](#12-outer-ring) | OuterRing | Ring with 120 grooves | 43 g | 2, 100 % | No | No | Fast |
-| [13](#13-triangle) | Tick_1 | The triangle | 0.3 g | 1, 100 % | No | No | Fast |
+| [1](#1-nut-shells) | 3dPrintHelper_M2Nut | 9 nut shells, 4 are needed | 0.6 g | 2, 100 % | No | No | Slow |
+| [2](#2-eccentric-shaft) | ECC_Shaft | The eccentric in the middle | 10 g | 2, 100 % | Yes | 2 | Fast |
+| [3](#3-cycloid) | Cycloid | The wobbling disc | 21 g | 2, 100 % | No | No | Slow |
+| [4](#4-output-disc) | OutputDisc | Output disc with its 105 teeth | 39 g | 2, 100 % | No | No | Fast |
+| [5](#5-gears-of-motor-1) | Motor1_GearStack | 4 gears of the triangle | 9 g | 2, 100 % | 1 gear | 1 | Fast |
+| [6](#6-gears-of-motor-2) | Motor2_GearStack | 4 gears of the needle | 11 g | 2, 100 % | 1 gear | 1 | Fast |
+| [7](#7-motor-holders) | MotorHolders | The two lids of the motors | 1.6 g | 2, 100 % | No | 1 | Slow |
+| [8](#8-connector-holders) | PogoPin_2P_Holder_2pieces | Both holders of the motor connectors | 7 g | 1, 100 % | Yes | 1 | Fast |
+| [9](#9-back-bearing-holder) | BackBearing_Holder | Holds the back ends of all gears | 28 g | 3, 100 % | No | No | Slow |
+| [10](#10-back-housing) | BottomHousing | Back housing, mesh and signature | 121 g | 3, 100 % | Yes | 2 | Slow |
+| [11](#11-top-housing) | TopHousing | The big one with the scale | 208 g + 17 g | 2, 100 % | In the model | 3 | Fast |
+| [12](#12-outer-ring) | OuterRing | Ring with 120 grooves | 43 g | 2, 100 % | No | No | Fast |
+| [13](#13-triangle) | Tick_1 | The triangle | 0.3 g | 1, 100 % | No | No | Fast |
 
 That's 500 g of PETG and 17 g of supports.
 
