@@ -1,12 +1,12 @@
 # The 3MF Files
 
-All 13 Bambu Studio files of the VOC Meter, one by one: what's on the plate, which settings are in the file, what to do at every pause, how the supports come off, and what has to fit where.
+The 13 Bambu Studio files of the VOC Meter, and one for the jigs. For each of them: what's on the plate, which settings are in the file, what to do at every pause, how the supports come off, and what has to fit where.
 
 [Back to Printables and Turnables](../README.md) · [Main README](../../../README.md) · [Turnables](../Turnables/README.md) · [Putting it together](../README.md#putting-it-together)
 
 **On this page:** [All files](#all-files) · [All plates in one file](#all-plates-in-one-file) · [Before the first print](#before-the-first-print) · [Settings](#settings) · [Supports and the marker](#supports-and-the-marker) · [Pauses](#pauses)
 
-**The files:** [1 Nut shells](#1-nut-shells) · [2 Eccentric shaft](#2-eccentric-shaft) · [3 Cycloid](#3-cycloid) · [4 Output disc](#4-output-disc) · [5 Gears of motor 1](#5-gears-of-motor-1) · [6 Gears of motor 2](#6-gears-of-motor-2) · [7 Motor holders](#7-motor-holders) · [8 Connector holders](#8-connector-holders) · [9 Back bearing holder](#9-back-bearing-holder) · [10 Back housing](#10-back-housing) · [11 Top housing](#11-top-housing) · [12 Outer ring](#12-outer-ring) · [13 Triangle](#13-triangle)
+**The files:** [1 Nut shells](#1-nut-shells) · [2 Eccentric shaft](#2-eccentric-shaft) · [3 Cycloid](#3-cycloid) · [4 Output disc](#4-output-disc) · [5 Gears of motor 1](#5-gears-of-motor-1) · [6 Gears of motor 2](#6-gears-of-motor-2) · [7 Motor holders](#7-motor-holders) · [8 Connector holders](#8-connector-holders) · [9 Back bearing holder](#9-back-bearing-holder) · [10 Back housing](#10-back-housing) · [11 Top housing](#11-top-housing) · [12 Outer ring](#12-outer-ring) · [13 Triangle](#13-triangle) · [Jigs](#jigs)
 
 **Then:** [Parts without a 3MF file](#parts-without-a-3mf-file) · [When something doesn't fit](#when-something-doesnt-fit)
 
@@ -31,12 +31,13 @@ The small parts come first, for a reason: they show you if your printer hits the
 | [11](#11-top-housing) | TopHousing | The big one with the scale | 208 g + 17 g | 2, 100 % | In the model | 3 | Fast |
 | [12](#12-outer-ring) | OuterRing | Ring with 120 grooves | 43 g | 2, 100 % | No | No | Fast |
 | [13](#13-triangle) | Tick_1 | The triangle | 0.3 g | 1, 100 % | No | No | Fast |
+| [+](#jigs) | Jigs | The two jigs for the shafts and rods | 10 g | 2, 100 % | No | 1 | Fast |
 
-That's 500 g of PETG and 17 g of supports.
+The 13 files of the meter are 500 g of PETG and 17 g of supports.
 
 ### All plates in one file
 
-[**VOC_All_Plates.3mf**](VOC_All_Plates.3mf) has all 13 plates in one project, in the same order as the table. Every plate has the name of its file, and the parts, supports and pauses are the same.
+[**VOC_All_Plates.3mf**](VOC_All_Plates.3mf) has all 13 plates of the meter in one project, in the same order as the table. The jigs are not in there. Every plate has the name of its file, and the parts, supports and pauses are the same.
 
 Bambu Studio keeps a few settings only once per project, so two things are different from the single files:
 
@@ -74,13 +75,13 @@ Only two files need the black filament: the top housing and the back housing.
 
 - Keep the **0.2 mm layers**, the way the parts lie, the 100 % infill and the supports without a gap. The pause heights depend on the layers.
 - The pauses are Bambu's `M400 U1`. After you change the printer in Bambu Studio, look at the slider again and check that they are still there.
-- **Another slicer?** Use the [STL files](../STL%20Files) and put in the pauses by hand. The black parts and the supports of the top housing have their own STL. Open them together with the white one, as one object with several parts.
+- **Another slicer?** Use the [STL files](../STL%20Files) and put in the pauses by hand. The black parts and the supports of the top housing have their own STL. Open them together with the white one, as one object with several parts. The same goes for the two halves of the [Rod_Finalizer](#jigs).
 
 ---
 
 ## Settings
 
-### The same in all 13 files
+### The same in all files
 
 | Setting | Value | What it's good for |
 | :--- | :---: | :--- |
@@ -102,7 +103,7 @@ Only two files need the black filament: the top housing and the back housing.
 
 | | Slow | Fast |
 | :--- | :---: | :---: |
-| Files | 1, 3, 7, 9, 10 | 2, 4, 5, 6, 8, 11, 12, 13 |
+| Files | 1, 3, 7, 9, 10 | 2, 4, 5, 6, 8, 11, 12, 13, Jigs |
 | Outer wall | 60 mm/s | 200 mm/s |
 | Inner wall | 60 mm/s | 300 mm/s |
 | Infill | 60 mm/s | 250 to 270 mm/s |
@@ -152,6 +153,7 @@ Each height is the first layer that gets printed **after** the pause, just like 
 | | **4.2 mm** | Marker on the 2 small supports |
 | | **5.6 mm** | Marker on the 12 big supports |
 | | **14.4 mm** | 10 standoffs M3 × 10 and 3 nuts M3 |
+| [Jigs](#jigs) | **18.0 mm** | Marker on the top of the thin half |
 
 - **Lay everything out before you start**, so the part doesn't cool down while it waits.
 - **Nothing may stick out.** Anything above the last layer gets hit by the nozzle.
@@ -589,20 +591,53 @@ Five layers, done in a few minutes. The countersinks for the screws are on the s
 
 ---
 
+## Jigs
+
+Not a part of the meter, but you need them to make its metal parts. The [Shaft_Shaper_5mm](../Turnables/README.md#twelve-shafts-for-the-rollers) gives the roller shafts their length and their flat. The [Rod_Finalizer_2d5mm](../Turnables/README.md#120-brass-rods-for-the-ring) holds a brass rod in the bench drill.
+
+| File | [Jigs.3mf](Jigs.3mf)<br>STL: [Rod_Finalizer, Part1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) · [Rod_Finalizer, Part2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl) · [Shaft_Shaper_5mm](../STL%20Files/Jigs/Shaft_Shaper_5mm.stl) |
+| :--- | :--- |
+| **On the plate** | Rod_Finalizer, 19 × 15 × 35.8 mm, both halves in one print. Shaft_Shaper, 13 × 11 × 17.2 mm |
+| **PETG** | 8.3 g and 2 g, any colour |
+| **In the file** | 2 walls, 100 % infill, Bambu standard, up to 300 mm/s, no supports |
+| **Pauses** | 18.0 mm |
+
+The two halves of the Rod_Finalizer are printed together, with the cylinder pointing up. There's a gap of 0.2 mm between them, but one half of the cylinder stands right on top of the thin half. That's where the marker comes in: the ink keeps them apart, and you don't need any supports.
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>On the plate</b><br><a href="Pictures/Jigs_Plate.png"><img src="Pictures/Jigs_Plate.png" width="100%" alt="The Rod_Finalizer with its cylinder pointing up, and the Shaft_Shaper"/></a><br>The thin half is at the front.</td>
+<td width="50%" valign="top"><b>Pause at 18.0 mm</b><br><a href="Pictures/Jigs_1_Marker.png"><img src="Pictures/Jigs_1_Marker.png" width="100%" alt="The top of the thin half is black, the thick half stays clean"/></a><br>Colour the whole top of the <b>thin half</b>, right up to the gap. Keep the thick half clean, the cylinder has to stick to it. Half a minute to dry, then Resume.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>Afterwards</b><br><a href="Pictures/Jigs_2_Apart.png"><img src="Pictures/Jigs_2_Apart.png" width="100%" alt="The thin half is pulled off, its top is black"/></a><br>Pull the thin half off. If the first layer holds them together, push a knife into the gap.</td>
+</tr>
+</table>
+
+- **How many?** One set is enough. With two or three Rod_Finalizers the 120 rods go faster: clone it in Bambu Studio, one pause does all of them.
+- **Measure the Shaft_Shaper.** Its height is the length of the roller shafts, so it has to be 17.2 mm.
+
+**What has to fit**
+
+| Where | In the model | What goes there |
+| :--- | :---: | :--- |
+| Rod_Finalizer, groove | 2.6 mm | Brass rod, 2.5 mm |
+| Rod_Finalizer, six holes | 2.3 mm | Screws M2 × 12 |
+| Rod_Finalizer, pockets in the thick half | 4.3 mm across | M2 nuts, 4 mm across |
+| Rod_Finalizer, cylinder | 13 mm | The chuck of the bench drill, it has to open that far |
+| Shaft_Shaper, hole | 5.1 mm | Aluminium shaft, 5 mm |
+
+---
+
 ## Parts without a 3MF file
 
-The three jigs and one spare part only exist as STL files. They already lie the right way on the bed.
-
-<a href="Pictures/Jigs_Plate.png"><img src="Pictures/Jigs_Plate.png" width="100%" alt="The three jigs on the print plate"/></a>
+One spare part only exists as an STL file. It already lies the right way on the bed.
 
 | Part | Qty | Size | PETG | How to print it |
 | :--- | :---: | :---: | :---: | :--- |
-| [Shaft_Shaper_5mm](../STL%20Files/Jigs/Shaft_Shaper_5mm.stl) | 1 | 13 × 11 × 17.2 mm | 2 g | 100 % infill. Its height is the length of the roller shafts, so check it: 17.2 mm |
-| [Rod_Finalizer_2d5mm_Part1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) | 1 to 3 | 19 × 15 × 35.8 mm | 6 g | 100 % infill, stands on its round neck, supports from the bed under the block |
-| [Rod_Finalizer_2d5mm_Part2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl) | 1 to 3 | 19 × 6.3 × 17.8 mm | 2.3 g | 100 % infill |
 | [MG2_Spur gear (25 teeth)](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) | instead of the ALT gear | 22 × 22 × 8.6 mm | 1.7 g | Like the other gears, supports from the bed under the teeth |
 
-Layers, temperatures and flow are the same as [above](#settings). What the jigs are good for is on the [Turnables page](../Turnables/README.md).
+Layers, temperatures and flow are the same as [above](#settings).
 
 ---
 

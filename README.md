@@ -119,7 +119,7 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 | Guide | What's in it |
 | :--- | :--- |
 | [**Printables and Turnables**](CAD/Printables%20and%20Turnables/README.md) | Everything you make for this meter, and how it goes together |
-| [**The 3D prints, file by file**](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/README.md) | All 13 print files: settings, every pause with a picture, supports, and what has to fit where |
+| [**The 3D prints, file by file**](CAD/Printables%20and%20Turnables/Bambu%203MF%20files/README.md) | All 13 print files and the jigs: settings, every pause with a picture, supports, and what has to fit where |
 | [**Turnables**](CAD/Printables%20and%20Turnables/Turnables/README.md) | A drawing of every shaft and rod, and how to make them with pictures of every step |
 | [**Electronics**](Electronics/README.md) | The board, its parts list, how to order and solder it |
 | [**Firmware**](Firmware/README.md) | Flashing, the set-up in four questions, all commands |

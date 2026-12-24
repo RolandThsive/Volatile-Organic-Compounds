@@ -122,7 +122,7 @@ An M2 × 6 goes into the back of every pin. The front only needs its thread in t
 
 ## Twelve shafts for the rollers
 
-**5x20_shaft**, 12 pieces · [5x20_shaft.step](../../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) · Jig: [Shaft_Shaper_5mm.stl](../STL%20Files/Jigs/Shaft_Shaper_5mm.stl)
+**5x20_shaft**, 12 pieces · [5x20_shaft.step](../../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) · Jig: [Shaft_Shaper_5mm](../Bambu%203MF%20files/README.md#jigs)
 
 <a href="Drawings/5x20_shaft.png"><img src="Drawings/5x20_shaft.png" width="760" alt="Drawing of the roller shaft, 17.2 mm long with a flat on one side"/></a>
 
@@ -158,11 +158,11 @@ Then do that eleven more times. Without the flat, the shaft would end up 0.9 mm 
 
 ## 120 brass rods for the ring
 
-**m2d5x36**, 120 pieces · [m2d5x36.step](../../Step%20Files/Parts/Housing%20Parts/m2d5x36.step) · Jig: [Part 1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) and [Part 2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl)
+**m2d5x36**, 120 pieces · [m2d5x36.step](../../Step%20Files/Parts/Housing%20Parts/m2d5x36.step) · Jig: [Rod_Finalizer_2d5mm](../Bambu%203MF%20files/README.md#jigs)
 
 <a href="Drawings/m2d5x36.png"><img src="Drawings/m2d5x36.png" width="760" alt="Drawing of the brass rod, 2.5 mm thick and 36 mm long"/></a>
 
-The jig is two printed halves, six M2 × 12 screws and six M2 nuts. It turns a bench drill into a lathe, and it's 35.8 mm long, so every rod comes out at 36 mm. No measuring needed.
+The jig is two halves from [one print](../Bambu%203MF%20files/README.md#jigs), six M2 × 12 screws and six M2 nuts. It turns a bench drill into a lathe, and it's 35.8 mm long, so every rod comes out at 36 mm. No measuring needed.
 
 <table>
 <tr>

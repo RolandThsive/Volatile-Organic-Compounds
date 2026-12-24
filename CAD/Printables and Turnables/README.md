@@ -57,9 +57,11 @@ One of the two needle gears is enough. The ALT version belongs on a needle shaft
 
 | Part | Qty | What it is | PETG | How to print it | Files |
 | :--- | :---: | :--- | :---: | :--- | :---: |
-| Shaft_Shaper_5mm | 1 | Length and flat of the roller shafts | 2.0 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](STL%20Files/Jigs/Shaft_Shaper_5mm.stl) |
-| Rod_Finalizer_2d5mm_Part1 | 1 | Holds a brass rod while the drill turns it | 6.0 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) |
-| Rod_Finalizer_2d5mm_Part2 | 1 | Its other half | 2.3 g | [Without a 3MF](Bambu%203MF%20files/README.md#parts-without-a-3mf-file) | [STL](STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl) |
+| Shaft_Shaper_5mm | 1 | Length and flat of the roller shafts | 2.0 g | [Jigs](Bambu%203MF%20files/README.md#jigs) | [3MF](Bambu%203MF%20files/Jigs.3mf) · [STL](STL%20Files/Jigs/Shaft_Shaper_5mm.stl) |
+| Rod_Finalizer_2d5mm_Part1 | 1 | Holds a brass rod while the drill turns it | 6.0 g | [Jigs](Bambu%203MF%20files/README.md#jigs) | [3MF](Bambu%203MF%20files/Jigs.3mf) · [STL](STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) |
+| Rod_Finalizer_2d5mm_Part2 | 1 | Its other half, comes out of the same print | 2.3 g | [Jigs](Bambu%203MF%20files/README.md#jigs) | [3MF](Bambu%203MF%20files/Jigs.3mf) · [STL](STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl) |
+
+All three are on one plate: [Jigs.3mf](Bambu%203MF%20files/Jigs.3mf).
 
 ### Colours
 
