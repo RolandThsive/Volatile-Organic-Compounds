@@ -65,7 +65,7 @@ Only two files need the black filament: the top housing and the back housing.
 
 - Keep the **0.2 mm layers**, the way the parts lie, the 100 % infill and the supports without a gap. The pause heights depend on the layers.
 - The pauses are Bambu's `M400 U1`. After you change the printer in Bambu Studio, look at the slider again and check that they are still there.
-- **Another slicer?** Use the STL files and put in the pauses by hand. The black parts and the supports of the top housing have their own STL. Open them together with the white one, as one object with several parts.
+- **Another slicer?** Use the [STL files](../STL%20Files) and put in the pauses by hand. The black parts and the supports of the top housing have their own STL. Open them together with the white one, as one object with several parts.
 
 ---
 
@@ -153,7 +153,7 @@ Each height is the first layer that gets printed **after** the pause, just like 
 
 ## 1. Nut shells
 
-| File | [3dPrintHelper_M2Nut.3mf](3dPrintHelper_M2Nut.3mf)<br>STL: [3dPrintHelper_M2Nut](../Housing%20Parts/3dPrintHelper_M2Nut.stl)<br>STEP: [3dPrintHelper_M2Nut](../../Step%20Files/Parts/Housing%20Parts/3dPrintHelper_M2Nut.step)<br>Render: [3dPrintHelper_M2Nut](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/3dPrintHelper_M2Nut.png) |
+| File | [3dPrintHelper_M2Nut.3mf](3dPrintHelper_M2Nut.3mf)<br>STL: [3dPrintHelper_M2Nut](../STL%20Files/Housing%20Parts/3dPrintHelper_M2Nut.stl)<br>STEP: [3dPrintHelper_M2Nut](../../Step%20Files/Parts/Housing%20Parts/3dPrintHelper_M2Nut.step)<br>Render: [3dPrintHelper_M2Nut](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/3dPrintHelper_M2Nut.png) |
 | :--- | :--- |
 | **On the plate** | 9 pieces, 6.6 × 5.7 × 3 mm each. The meter needs 4 |
 | **PETG** | 0.6 g, white or black |
@@ -178,7 +178,7 @@ Four M2 nuts get buried in the back housing. Without a shell, the next layer wou
 
 ## 2. Eccentric shaft
 
-| File | [ECC_Shaft.3mf](ECC_Shaft.3mf)<br>STL: [ECC_Shaft](../Cycloidal%20Parts/ECC_Shaft.stl)<br>STEP: [ECC_Shaft](../../Step%20Files/Parts/Cycloidal%20Parts/ECC_Shaft.step)<br>Render: [ECC_Shaft](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/ECC_Shaft.png) |
+| File | [ECC_Shaft.3mf](ECC_Shaft.3mf)<br>STL: [ECC_Shaft](../STL%20Files/Cycloidal%20Parts/ECC_Shaft.stl)<br>STEP: [ECC_Shaft](../../Step%20Files/Parts/Cycloidal%20Parts/ECC_Shaft.step)<br>Render: [ECC_Shaft](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/ECC_Shaft.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 30 × 30 × 20.2 mm, thick end down |
 | **PETG** | 10 g, white or black |
@@ -214,7 +214,7 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 ## 3. Cycloid
 
-| File | [Cycloid.3mf](Cycloid.3mf)<br>STL: [Cycloid](../Cycloidal%20Parts/Cycloid.stl)<br>STEP: [Cycloid](../../Step%20Files/Parts/Cycloidal%20Parts/Cycloid.step)<br>Render: [Cycloid](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Cycloid.png) |
+| File | [Cycloid.3mf](Cycloid.3mf)<br>STL: [Cycloid](../STL%20Files/Cycloidal%20Parts/Cycloid.stl)<br>STEP: [Cycloid](../../Step%20Files/Parts/Cycloidal%20Parts/Cycloid.step)<br>Render: [Cycloid](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Cycloid.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 80 × 80 × 7 mm |
 | **PETG** | 21 g, black or gold |
@@ -241,7 +241,7 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 ## 4. Output disc
 
-| File | [OutputDisc.3mf](OutputDisc.3mf)<br>STL: [Output_disc, with the gear](../Cycloidal%20Parts/Output_disc.stl)<br>STEP: [Output_disc](../../Step%20Files/Parts/Cycloidal%20Parts/Output_disc.step) · [Spur gear (105 teeth)](../../Step%20Files/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.step)<br>Render: [Output_disc](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Output_disc.png) · [Spur gear (105 teeth)](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.png) |
+| File | [OutputDisc.3mf](OutputDisc.3mf)<br>STL: [Output_disc, with the gear](../STL%20Files/Cycloidal%20Parts/Output_disc.stl)<br>STEP: [Output_disc](../../Step%20Files/Parts/Cycloidal%20Parts/Output_disc.step) · [Spur gear (105 teeth)](../../Step%20Files/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.step)<br>Render: [Output_disc](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Output_disc.png) · [Spur gear (105 teeth)](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Spur%20gear%20%28105%20teeth%29.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 86 × 86 × 13 mm, teeth down |
 | **PETG** | 39 g, white or black |
@@ -268,7 +268,7 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 ## 5. Gears of motor 1
 
-| File | [Motor1_GearStack.3mf](Motor1_GearStack.3mf)<br>STL: [33 and 11 teeth](../Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) · [16](../Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.stl) · [14](../Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.stl) · [35](../Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl)<br>STEP: [33](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) · [11](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) · [16](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.step) · [14](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.step) · [35](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step)<br>Render: [33](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.png) · [11](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.png) · [16](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.png) · [14](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.png) · [35](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.png) |
+| File | [Motor1_GearStack.3mf](Motor1_GearStack.3mf)<br>STL: [33 and 11 teeth](../STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20and%2011%20teeth%29.stl) · [16](../STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.stl) · [14](../STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.stl) · [35](../STL%20Files/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.stl)<br>STEP: [33](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.step) · [11](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.step) · [16](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.step) · [14](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.step) · [35](../../Step%20Files/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.step)<br>Render: [33](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2833%20teeth%29.png) · [11](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2811%20teeth%29.png) · [16](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2816%20teeth%29.png) · [14](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2814%20teeth%29.png) · [35](../../../Pictures/FreeCAD%20Renders/Parts/Motor1_GearStack%20Parts/MG1_Spur%20gear%20%2835%20teeth%29.png) |
 | :--- | :--- |
 | **On the plate** | 4 gears, all for the triangle |
 | **PETG** | 9 g, white or black |
@@ -313,7 +313,7 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 ## 6. Gears of motor 2
 
-| File | [Motor2_GearStack.3mf](Motor2_GearStack.3mf)<br>STL: [25 and 16 teeth](../Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [14](../Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [44](../Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [ALT 25](../Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl)<br>STEP: [25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) · [16](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [14](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [44](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [ALT 25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step)<br>Render: [25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.png) · [16](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.png) · [14](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.png) · [44](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.png) · [ALT 25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.png) |
+| File | [Motor2_GearStack.3mf](Motor2_GearStack.3mf)<br>STL: [25 and 16 teeth](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20and%2016%20teeth%29.stl) · [14](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.stl) · [44](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.stl) · [ALT 25](../STL%20Files/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.stl)<br>STEP: [25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.step) · [16](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.step) · [14](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.step) · [44](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.step) · [ALT 25](../../Step%20Files/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.step)<br>Render: [25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2830%20teeth%29.png) · [16](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2816%20teeth%29.png) · [14](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2814%20teeth%29.png) · [44](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2844%20teeth%29.png) · [ALT 25](../../../Pictures/FreeCAD%20Renders/Parts/Motor2_GearStack%20Parts/MG2_ALTSpur%20gear%20%2825%20teeth%29.png) |
 | :--- | :--- |
 | **On the plate** | 4 gears, all for the needle |
 | **PETG** | 11 g, white or black |
@@ -360,7 +360,7 @@ The best part to start with. It's small, it has both kinds of bearing seats, ins
 
 ## 7. Motor holders
 
-| File | [MotorHolders.3mf](MotorHolders.3mf)<br>STL: [MotorUnit1Holder](../Housing%20Parts/MotorUnit1Holder.stl) · [MotorUnit2Holder](../Housing%20Parts/MotorUnit2Holder.stl)<br>STEP: [MotorUnit1Holder](../../Step%20Files/Parts/Housing%20Parts/MotorUnit1Holder.step) · [MotorUnit2Holder](../../Step%20Files/Parts/Housing%20Parts/MotorUnit2Holder.step)<br>Render: [MotorUnit1Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/MotorUnit1Holder.png) · [MotorUnit2Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/MotorUnit2Holder.png) |
+| File | [MotorHolders.3mf](MotorHolders.3mf)<br>STL: [MotorUnit1Holder](../STL%20Files/Housing%20Parts/MotorUnit1Holder.stl) · [MotorUnit2Holder](../STL%20Files/Housing%20Parts/MotorUnit2Holder.stl)<br>STEP: [MotorUnit1Holder](../../Step%20Files/Parts/Housing%20Parts/MotorUnit1Holder.step) · [MotorUnit2Holder](../../Step%20Files/Parts/Housing%20Parts/MotorUnit2Holder.step)<br>Render: [MotorUnit1Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/MotorUnit1Holder.png) · [MotorUnit2Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/MotorUnit2Holder.png) |
 | :--- | :--- |
 | **On the plate** | 2 pieces, 25 × 25 × 1.8 mm each, at the front of the plate |
 | **PETG** | 1.6 g, white or black |
@@ -387,7 +387,7 @@ The lids over the two motors. They look almost the same, so they have a name on 
 
 ## 8. Connector holders
 
-| File | [PogoPin_2P_Holder_2pieces.3mf](PogoPin_2P_Holder_2pieces.3mf)<br>STL: [PogoPin_2P_Holder](../Housing%20Parts/PogoPin_2P_Holder.stl)<br>STEP: [PogoPin_2P_Holder](../../Step%20Files/Parts/Housing%20Parts/PogoPin_2P_Holder.step)<br>Render: [PogoPin_2P_Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/PogoPin_2P_Holder.png) |
+| File | [PogoPin_2P_Holder_2pieces.3mf](PogoPin_2P_Holder_2pieces.3mf)<br>STL: [PogoPin_2P_Holder](../STL%20Files/Housing%20Parts/PogoPin_2P_Holder.stl)<br>STEP: [PogoPin_2P_Holder](../../Step%20Files/Parts/Housing%20Parts/PogoPin_2P_Holder.step)<br>Render: [PogoPin_2P_Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/PogoPin_2P_Holder.png) |
 | :--- | :--- |
 | **On the plate** | 2 pieces, 25 × 32 × 11 mm each |
 | **PETG** | 7 g, white or black |
@@ -420,7 +420,7 @@ They hold the magnetic connectors of the motors in the back housing.
 
 ## 9. Back bearing holder
 
-| File | [BackBearing_Holder.3mf](BackBearing_Holder.3mf)<br>STL: [BackBearing_Holder](../Housing%20Parts/BackBearing_Holder.stl)<br>STEP: [BackBearing_Holder](../../Step%20Files/Parts/Housing%20Parts/BackBearing_Holder.step)<br>Render: [BackBearing_Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/BackBearing_Holder.png) |
+| File | [BackBearing_Holder.3mf](BackBearing_Holder.3mf)<br>STL: [BackBearing_Holder](../STL%20Files/Housing%20Parts/BackBearing_Holder.stl)<br>STEP: [BackBearing_Holder](../../Step%20Files/Parts/Housing%20Parts/BackBearing_Holder.step)<br>Render: [BackBearing_Holder](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/BackBearing_Holder.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 108 × 120 × 5.6 mm, front side down |
 | **PETG** | 28 g, white or black |
@@ -450,7 +450,7 @@ One plate for the back ends of all gears. If its holes sit right, everything run
 
 ## 10. Back housing
 
-| File | [BottomHousing.3mf](BottomHousing.3mf)<br>STL: [BackHousing](../Housing%20Parts/BackHousing.stl) · [BackHousing_Black](../Housing%20Parts/BackHousing_Black.stl)<br>STEP: [BackHousing](../../Step%20Files/Parts/Housing%20Parts/BackHousing.step) · [Mesh](../../Step%20Files/Parts/Housing%20Parts/Mesh.step) · [Logo](../../Step%20Files/Parts/Housing%20Parts/Logo.step) · [Logo (1)](../../Step%20Files/Parts/Housing%20Parts/Logo%20%281%29.step) · [Logo (2)](../../Step%20Files/Parts/Housing%20Parts/Logo%20%282%29.step)<br>Render: [BackHousing](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/BackHousing.png) · [from the back](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/BackHousing_Back.png) |
+| File | [BottomHousing.3mf](BottomHousing.3mf)<br>STL: [BackHousing](../STL%20Files/Housing%20Parts/BackHousing.stl) · [BackHousing_Black](../STL%20Files/Housing%20Parts/BackHousing_Black.stl)<br>STEP: [BackHousing](../../Step%20Files/Parts/Housing%20Parts/BackHousing.step) · [Mesh](../../Step%20Files/Parts/Housing%20Parts/Mesh.step) · [Logo](../../Step%20Files/Parts/Housing%20Parts/Logo.step) · [Logo (1)](../../Step%20Files/Parts/Housing%20Parts/Logo%20%281%29.step) · [Logo (2)](../../Step%20Files/Parts/Housing%20Parts/Logo%20%282%29.step)<br>Render: [BackHousing](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/BackHousing.png) · [from the back](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/BackHousing_Back.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 152 × 152 × 17 mm, outside down. The STEP file is called BackHousing |
 | **PETG** | 120 g white, 1 g black |
@@ -490,7 +490,7 @@ One plate for the back ends of all gears. If its holes sit right, everything run
 
 ## 11. Top housing
 
-| File | [TopHousing.3mf](TopHousing.3mf)<br>STL: [TopHousing](../Housing%20Parts/TopHousing.stl) · [TopHousing_Black](../Housing%20Parts/TopHousing_Black.stl) · [TopHousing_Supports](../Housing%20Parts/TopHousing_Supports.stl)<br>STEP: [TopHousing](../../Step%20Files/Parts/Housing%20Parts/TopHousing.step)<br>Render: [TopHousing](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/TopHousing.png) · [from the back](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/TopHousing_Back.png) |
+| File | [TopHousing.3mf](TopHousing.3mf)<br>STL: [TopHousing](../STL%20Files/Housing%20Parts/TopHousing.stl) · [TopHousing_Black](../STL%20Files/Housing%20Parts/TopHousing_Black.stl) · [TopHousing_Supports](../STL%20Files/Housing%20Parts/TopHousing_Supports.stl)<br>STEP: [TopHousing](../../Step%20Files/Parts/Housing%20Parts/TopHousing.step)<br>Render: [TopHousing](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/TopHousing.png) · [from the back](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/TopHousing_Back.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 152 × 152 × 17 mm, face down |
 | **PETG** | 203 g white, 4 g black, 17 g for the supports |
@@ -538,7 +538,7 @@ The long one, and the one where a mistake hurts the most. **Have ready:** the ma
 
 ## 12. Outer ring
 
-| File | [OuterRing.3mf](OuterRing.3mf)<br>STL: [OuterRing](../Housing%20Parts/OuterRing.stl)<br>STEP: [OuterRing](../../Step%20Files/Parts/Housing%20Parts/OuterRing.step)<br>Render: [OuterRing](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/OuterRing.png) |
+| File | [OuterRing.3mf](OuterRing.3mf)<br>STL: [OuterRing](../STL%20Files/Housing%20Parts/OuterRing.stl)<br>STEP: [OuterRing](../../Step%20Files/Parts/Housing%20Parts/OuterRing.step)<br>Render: [OuterRing](../../../Pictures/FreeCAD%20Renders/Parts/Housing%20Parts/OuterRing.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 158 × 158 × 36 mm, front side down |
 | **PETG** | 43 g, white |
@@ -563,7 +563,7 @@ The long one, and the one where a mistake hurts the most. **Have ready:** the ma
 
 ## 13. Triangle
 
-| File | [Tick_1.3mf](Tick_1.3mf)<br>STL: [Tick_1](../Cycloidal%20Parts/Tick_1.stl)<br>STEP: [Tick_1](../../Step%20Files/Parts/Cycloidal%20Parts/Tick_1.step)<br>Render: [Tick_1](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Tick_1.png) |
+| File | [Tick_1.3mf](Tick_1.3mf)<br>STL: [Tick_1](../STL%20Files/Cycloidal%20Parts/Tick_1.stl)<br>STEP: [Tick_1](../../Step%20Files/Parts/Cycloidal%20Parts/Tick_1.step)<br>Render: [Tick_1](../../../Pictures/FreeCAD%20Renders/Parts/Cycloidal%20Parts/Tick_1.png) |
 | :--- | :--- |
 | **On the plate** | 1 piece, 41 × 22 × 1 mm, front side down |
 | **PETG** | 0.3 g, black or gold |
@@ -589,11 +589,11 @@ The three jigs and two spare parts only exist as STL files. They already lie the
 
 | Part | Qty | Size | PETG | How to print it |
 | :--- | :---: | :---: | :---: | :--- |
-| [Shaft_Shaper_5mm](../Jigs/Shaft_Shaper_5mm.stl) | 1 | 13 × 11 × 17.2 mm | 2 g | 100 % infill. Its height is the length of the roller shafts, so check it: 17.2 mm |
-| [Rod_Finalizer_2d5mm_Part1](../Jigs/Rod_Finalizer_2d5mm_Part1.stl) | 1 to 3 | 19 × 15 × 35.8 mm | 6 g | 100 % infill, stands on its round neck, supports from the bed under the block |
-| [Rod_Finalizer_2d5mm_Part2](../Jigs/Rod_Finalizer_2d5mm_Part2.stl) | 1 to 3 | 19 × 6.3 × 17.8 mm | 2.3 g | 100 % infill |
-| [MG2_Spur gear (25 teeth)](../Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) | instead of the ALT gear | 22 × 22 × 8.6 mm | 1.7 g | Like the other gears, supports from the bed under the teeth |
-| [Tick2_rod_Long](../Cycloidal%20Parts/Tick2_rod_Long.stl) | instead of a turned shaft | 11.4 × 11.4 × 32.7 mm | 1.7 g | 100 % infill, slowly. Nobody has tested it yet |
+| [Shaft_Shaper_5mm](../STL%20Files/Jigs/Shaft_Shaper_5mm.stl) | 1 | 13 × 11 × 17.2 mm | 2 g | 100 % infill. Its height is the length of the roller shafts, so check it: 17.2 mm |
+| [Rod_Finalizer_2d5mm_Part1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) | 1 to 3 | 19 × 15 × 35.8 mm | 6 g | 100 % infill, stands on its round neck, supports from the bed under the block |
+| [Rod_Finalizer_2d5mm_Part2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl) | 1 to 3 | 19 × 6.3 × 17.8 mm | 2.3 g | 100 % infill |
+| [MG2_Spur gear (25 teeth)](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl) | instead of the ALT gear | 22 × 22 × 8.6 mm | 1.7 g | Like the other gears, supports from the bed under the teeth |
+| [Tick2_rod_Long](../STL%20Files/Cycloidal%20Parts/Tick2_rod_Long.stl) | instead of a turned shaft | 11.4 × 11.4 × 32.7 mm | 1.7 g | 100 % infill, slowly. Nobody has tested it yet |
 
 Layers, temperatures and flow are the same as [above](#settings). What the jigs are good for is on the [Turnables page](../Turnables/README.md).
 

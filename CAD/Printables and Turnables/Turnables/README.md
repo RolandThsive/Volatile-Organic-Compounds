@@ -122,7 +122,7 @@ An M2 × 6 goes into the back of every pin. The front only needs its thread in t
 
 ## Twelve shafts for the rollers
 
-**5x20_shaft**, 12 pieces · [5x20_shaft.step](../../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) · Jig: [Shaft_Shaper_5mm.stl](../Jigs/Shaft_Shaper_5mm.stl)
+**5x20_shaft**, 12 pieces · [5x20_shaft.step](../../Step%20Files/Hardware/Fasteners/Shafts/5x20_shaft.step) · Jig: [Shaft_Shaper_5mm.stl](../STL%20Files/Jigs/Shaft_Shaper_5mm.stl)
 
 <a href="Drawings/5x20_shaft.png"><img src="Drawings/5x20_shaft.png" width="760" alt="Drawing of the roller shaft, 17.2 mm long with a flat on one side"/></a>
 
@@ -158,7 +158,7 @@ Then do that eleven more times. Without the flat, the shaft would end up 0.9 mm 
 
 ## 120 brass rods for the ring
 
-**m2d5x30**, 120 pieces · [m2d5x30.step](../../Step%20Files/Parts/Housing%20Parts/m2d5x30.step) · Jig: [Part 1](../Jigs/Rod_Finalizer_2d5mm_Part1.stl) and [Part 2](../Jigs/Rod_Finalizer_2d5mm_Part2.stl)
+**m2d5x30**, 120 pieces · [m2d5x30.step](../../Step%20Files/Parts/Housing%20Parts/m2d5x30.step) · Jig: [Part 1](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part1.stl) and [Part 2](../STL%20Files/Jigs/Rod_Finalizer_2d5mm_Part2.stl)
 
 <a href="Drawings/m2d5x30.png"><img src="Drawings/m2d5x30.png" width="760" alt="Drawing of the brass rod, 2.5 mm thick and 36 mm long"/></a>
 
@@ -196,7 +196,7 @@ The jig is two printed halves, six M2 × 12 screws and six M2 nuts. It turns a b
 
 The only part that really wants a lathe. Start with a **12 mm rod** of aluminium, brass or steel.
 
-**25.7 or 22.8 mm?** The thin part is 25.7 mm long for the gear that comes with the 3MF file, `MG2_ALTSpur gear (25 teeth)`. It grips the shaft 5 mm deep and has a set screw. In the STEP file it's 22.8 mm, that fits the plain [`MG2_Spur gear (25 teeth)`](../Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl), which is only pushed or glued on.
+**25.7 or 22.8 mm?** The thin part is 25.7 mm long for the gear that comes with the 3MF file, `MG2_ALTSpur gear (25 teeth)`. It grips the shaft 5 mm deep and has a set screw. In the STEP file it's 22.8 mm, that fits the plain [`MG2_Spur gear (25 teeth)`](../STL%20Files/Motor2_GearStack%20Parts/MG2_Spur%20gear%20%2825%20teeth%29.stl), which is only pushed or glued on.
 
 The one with 25.7 mm as a STEP file, if somebody else turns it for you: [Tick2_rod_Long.step](../../Miscellaneous%20Stuff/Tick2_rod_Long.step).
 
@@ -261,6 +261,6 @@ Almost everything works without one:
 | Rollers | The jig, a vice, a saw and files. That's the normal way |
 | Brass rods | The jig and a bench drill. That's the normal way too |
 | Needle | A drill and a file |
-| Shaft of the needle | A 6 mm rod with the same flat, and a printed hub with two holes: one for the rod with a set screw, one for the needle. Or print the whole shaft: [`Tick2_rod_Long.stl`](../Cycloidal%20Parts/Tick2_rod_Long.stl), but nobody has tested it yet |
+| Shaft of the needle | A 6 mm rod with the same flat, and a printed hub with two holes: one for the rod with a set screw, one for the needle. Or print the whole shaft: [`Tick2_rod_Long.stl`](../STL%20Files/Cycloidal%20Parts/Tick2_rod_Long.stl), but nobody has tested it yet |
 
 **Is a shaft straight?** Roll it over a glass plate and listen. A bent one rattles.
