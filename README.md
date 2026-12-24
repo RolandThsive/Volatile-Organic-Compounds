@@ -93,7 +93,7 @@ Which tick shows what? Anything can be assigned to anything, one letter in the [
 
 </div>
 
-**More to look at:** [the meter cut open](Pictures/Cross%20Sections/README.md) · [exploded view and gear map, with every part named](Pictures/Labelled%20Pictures/README.md) · [34 interactive 3D models](CAD/GLTF%20Files/README.md)
+**More to look at:** [the meter cut open](Pictures/Cross%20Sections/README.md) · [exploded view and gear map, with every part named](Pictures/Labelled%20Pictures/README.md) · [35 interactive 3D models](CAD/GLTF%20Files/README.md)
 
 ---
 
@@ -234,7 +234,7 @@ Volatile-Organic-Compounds/
 │   │   ├── Bambu 3MF files/  # Ready to print, with settings, supports and pauses
 │   │   ├── Turnables/        # Drawings of all shafts and rods, and how to make them
 │   │   └── ...               # The same parts as STL files
-│   ├── GLTF Files/           # 34 models for the web, with a viewer
+│   ├── GLTF Files/           # 35 models for the web, with a viewer
 │   ├── Blender Projects/     # Whole meter (rigged), main board, vice
 │   └── Miscellaneous Stuff/  # The lathe and its tools as STEP files, for the pictures in the guides
 ├── Electronics/
